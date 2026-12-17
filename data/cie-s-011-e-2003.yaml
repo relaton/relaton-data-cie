@@ -14,8 +14,9 @@ docidentifier:
 - content: CIE S 011/E:2003
   type: CIE
   primary: true
-- content: ISO 15469:2004
+- content: ISO 15469:2004(E)
   type: ISO
+  primary: true
 docnumber: S 011/E:2003
 date:
 - type: published

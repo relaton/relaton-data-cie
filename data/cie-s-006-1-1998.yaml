@@ -9,8 +9,9 @@ docidentifier:
 - content: CIE S 006.1/1998
   type: CIE
   primary: true
-- content: ISO 16508:1999
+- content: ISO 16508:1999(E)
   type: ISO
+  primary: true
 docnumber: S 006.1/1998
 date:
 - type: published

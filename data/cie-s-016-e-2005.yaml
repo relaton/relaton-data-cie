@@ -14,8 +14,9 @@ docidentifier:
 - content: CIE S 016/E:2005
   type: CIE
   primary: true
-- content: ISO 8995-3:2006
+- content: ISO 8995-3:2006(E)
   type: ISO
+  primary: true
 docnumber: S 016/E:2005
 date:
 - type: published
