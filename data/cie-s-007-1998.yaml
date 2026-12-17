@@ -14,8 +14,9 @@ docidentifier:
 - content: CIE S 007/1998
   type: CIE
   primary: true
-- content: ISO 17166:1999
+- content: ISO 17166:1999(E)
   type: ISO
+  primary: true
 docnumber: S 007/1998
 date:
 - type: published

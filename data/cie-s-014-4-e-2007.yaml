@@ -14,8 +14,9 @@ docidentifier:
 - content: CIE S 014-4/E:2007
   type: CIE
   primary: true
-- content: ISO 11664-4:2008
+- content: ISO 11664-4:2008(E)
   type: ISO
+  primary: true
 docnumber: S 014-4/E:2007
 date:
 - type: published

@@ -16,8 +16,9 @@ docidentifier:
 - content: CIE S 010/E:2004
   type: CIE
   primary: true
-- content: ISO 23539:2005
+- content: ISO 23539:2005(E)
   type: ISO
+  primary: true
 docnumber: S 010/E:2004
 date:
 - type: published

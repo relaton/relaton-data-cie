@@ -9,8 +9,9 @@ docidentifier:
 - content: CIE S 019/E:2006
   type: CIE
   primary: true
-- content: ISO 28077:2006
+- content: ISO 28077:2006(E)
   type: ISO
+  primary: true
 docnumber: S 019/E:2006
 date:
 - type: published
