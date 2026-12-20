@@ -211,7 +211,7 @@
     language:
       code: E
       format: slash_colon
-  :file: data/cie-s-014-4-e2007.yaml
+  :file: data/cie-s-014-4-e-2007.yaml
 - :id:
     _type: pubid:cie:standard
     number: '014'
@@ -2627,6 +2627,14 @@
     number: '249'
     year: '2022'
   :file: data/cie-249-2022.yaml
+- :id:
+    _type: pubid:cie:corrigendum
+    number: '1'
+    base:
+      _type: pubid:cie:standard
+      number: '249'
+      year: '2022'
+  :file: data/cie-249-2022-cor1.yaml
 - :id:
     _type: pubid:cie:standard
     number: '250'
