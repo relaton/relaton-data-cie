@@ -3,9 +3,13 @@ id: CIEISO899512025
 schema_version: v1.5.6
 type: standard
 title:
-- content: CIE ISO 8995-1:2025(en)
+- content: Light and lighting
+  type: title-intro
+- content: Lighting of work places
   type: title-main
-- content: CIE ISO 8995-1:2025(en)
+- content: 'Part 1: Indoor'
+  type: title-part
+- content: 'Light and lighting - Lighting of work places - Part 1: Indoor'
   type: main
 source:
 - type: src

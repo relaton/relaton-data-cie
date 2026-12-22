@@ -1,0 +1,54 @@
+---
+id: CIETN0012014
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 001:2014
+  type: title-main
+- content: CIE TN 001:2014
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-001-2014?product_id=3163376
+docidentifier:
+- content: CIE TN 001:2014
+  type: CIE
+  primary: true
+docnumber: TN 001:2014
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.001.2014Chromaticity difference of light sources needs
+    to be specified in many cases, for example for angular colour uniformity, shift
+    of colour during lifetime (colour maintenance) and individual colour variation
+    of products. The chromaticity difference of light stimuli, in general, is expressed
+    by the distance in the CIE 1976 uniform chromaticity scale (UCS) diagram (CIE,
+    2004; ISO/CIE, 2009), known as CIE (u'',v'') chromaticity diagram or simply CIE
+    (u'',v'') diagram, which represents the uniform chromaticity space for light stimuli
+    officially recommended by the CIE. The term “chromaticity difference” should not
+    be confused with colour difference of object colours, which is measured as the
+    Euclidean distance in a three-dimensional object colour space such as CIE L*a*b*
+    (also called CIELAB) (CIE, 2004; ISO/CIE, 2008) or with a colour difference formula
+    such as CIEDE2000 (ISO/CIE, 2014), which requires a white reference.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

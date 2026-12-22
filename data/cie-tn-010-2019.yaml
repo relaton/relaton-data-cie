@@ -1,0 +1,54 @@
+---
+id: CIETN0102019
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 010:2019
+  type: title-main
+- content: CIE TN 010:2019
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-010-2019?product_id=3163387
+docidentifier:
+- content: CIE TN 010:2019
+  type: CIE
+  primary: true
+docnumber: TN 010:2019
+date:
+- type: published
+  at: '2019'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.010.2019This document provides recommended methods for
+    determining the optical beam axis of a directional light source; for performing
+    a coordinate transformation to orient the luminous intensity distribution in the
+    direction of the optical beam axis; and for determination of the centre beam intensity
+    and beam angle(s) from the re-oriented luminous intensity distribution.Many regional
+    standards and regulations require a manufacturer of directional light sources
+    to publish the beam angle (or beam angles for non-symmetrical sources) and centre
+    beam luminous intensity of their products as well as derived data such as the
+    useful luminous flux or zonal lumen values. However, these data are calculated
+    from the optical beam axis and therefore their determination requires a precise,
+    repeatable and unambiguous method of identifying the optical beam axis of a light
+    source. This document provides guidance to this end.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

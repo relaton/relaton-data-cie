@@ -1,0 +1,75 @@
+---
+id: CIETN0032015
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 003:2015
+  type: title-main
+- content: CIE TN 003:2015
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-003-2015?product_id=3163380
+docidentifier:
+- content: CIE TN 003:2015
+  type: CIE
+  primary: true
+docnumber: TN 003:2015
+date:
+- type: published
+  at: '2015'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.003.2015This Technical Note deals with the role of the
+    eye in processing light information and the measurement of the eye’s light exposure,
+    with particular emphasis on the physiological or photobiological effects whose
+    distinction from visual perception has become widely recognized since the discovery
+    of melanopsin in human retinal ganglion cells. The Technical Note summarizes the
+    proceedings and consensus of The 1st International Workshop on Circadian and Neurophysiological
+    Photometry (“IWCNP 2013”, the “Workshop”) and aims to provide an interpretation
+    for governments, the lighting community and professionals working in public health,
+    and to highlight the importance of scientific advances and the growing evidence
+    base in this area.On 28 February 2013 a report was formally requested by Division
+    6 of the CIE, to summarize the views of an independent scientific workshop of
+    international experts in the fields of circadian and neurophysiological photoreception,
+    primarily composed of non-lighting specialists, for whose work the measurement
+    of light has become an important issue. The role of rapporteur was offered to
+    and accepted by Luke L.A. Price, GB.The reportership was originally charged with
+    producing a report to the CIE, which the CIE would issue as a free downloadable
+    electronic publication. The CIE felt that an independent workshop would provide
+    a step towards future measurement standards related to the non-visual effects
+    of light on health. However, as some of the IWCNP recommendations might be mistaken
+    for CIE recommendations or even standards, and as in some places these do not
+    comply with the SI system, which the CIE supports, the scope of the reportership
+    was modified.The intention of these changes are that this Technical Note shall
+    replace the need for the report originally requested, and include CIE comments
+    related to its own measurement recommendations. This publication is available
+    as a freely downloadable electronic document, together with an SI-compliant version
+    of the Workshop’s toolbox (downloadable at http://files.cie.co.at/784_TN003_Toolbox.xls),
+    which it is hoped will support researchers in expressing their measurements as
+    SI quantities and in SI units.It is important to appreciate that the difference
+    between the Workshop and CIE recommendations relates solely to the description
+    of quantities and units, and not their underlying nature. Every care has been
+    taken to ensure the reader can easily distinguish between the IWCNP and CIE systems.
+    The CIE is prepared to support the Workshop consensus provided compliant SI units
+    are adopted.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

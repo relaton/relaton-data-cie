@@ -1,0 +1,49 @@
+---
+id: CIETN0042016
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 004:2016
+  type: title-main
+- content: CIE TN 004:2016
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-004-2016?product_id=3163381
+docidentifier:
+- content: CIE TN 004:2016
+  type: CIE
+  primary: true
+docnumber: TN 004:2016
+date:
+- type: published
+  at: '2016'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.004.2016This Technical Note gives guidance on the use
+    of terms and units in photometry, particularly in relation to terms and units
+    applicable for mesopic photometry. It can be used in conjunction with CIE 191:2010
+    (CIE, 2010), which gives details of the method that should be used to calculate
+    mesopic quantities and is fully compliant with the requirements of the SI system
+    (Organisation Intergouvernementale de la Convention du Mètre, 2006) and the principles
+    governing photometry (BIPM, 1983).'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

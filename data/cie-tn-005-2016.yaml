@@ -1,0 +1,45 @@
+---
+id: CIETN0052016
+schema_version: v1.5.6
+type: standard
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-005-2016?product_id=3163382
+docidentifier:
+- content: CIE TN 005:2016
+  type: CIE
+  primary: true
+docnumber: TN 005:2016
+date:
+- type: published
+  at: '2016'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.005.2016This Technical Note gives guidance on specifying
+    the performance of lighting products for applications such as lighting of roads
+    and pedestrian areas at night, where the eye is adapted to mesopic conditions.
+    It can be used in conjunction with CIE 191:2010 (CIE, 2010a), which gives details
+    of the method to be used to calculate mesopic quantities. This Technical Note
+    does not give guidance relating to how to choose the most suitable lighting product
+    for any particular application; such information is available in the relevant
+    specification standards and application guides, including CIE 206:2014 (CIE, 2014).'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

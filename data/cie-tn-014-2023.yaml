@@ -1,0 +1,52 @@
+---
+id: CIETN0142023
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 014:2023
+  type: title-main
+- content: CIE TN 014:2023
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-014-2023?product_id=3163391
+docidentifier:
+- content: CIE TN 014:2023
+  type: CIE
+  primary: true
+docnumber: TN 014:2023
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.014.2023Technical Report CIE 232:2019 specifies a supplement
+    to the Unified Glare Rating (UGR) method to determine the glare source area in
+    case the glare source has a non-uniform luminance. The method requires high dynamic
+    range (HDR) luminance images of the glare source. In this Technical Note, an HDR
+    luminance image measurement setup is described that can be used to generate images
+    according to CIE 232:2019 specifications. Two examples of such measurements are
+    given, including the image analysis and the determination of the glare source
+    dimensions. Although some guidance is given, this Technical Note is not intended
+    to be a detailed measurement guide and should be used in conjunction with other
+    CIE publications.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

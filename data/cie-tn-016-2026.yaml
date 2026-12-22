@@ -1,0 +1,77 @@
+---
+id: CIETN0162026
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 016:2026
+  type: title-main
+- content: CIE TN 016:2026
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-016-2026?product_id=3163393
+docidentifier:
+- content: CIE TN 016:2026
+  type: CIE
+  primary: true
+docnumber: TN 016:2026
+date:
+- type: published
+  at: '2026'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.016.2026Small variations in light intensity, spectral
+    quality, or timing during clinical or basic research studies can result in substantial
+    differences in observed responses. Therefore, suitable measurement and reporting
+    practices are becoming increasingly important in lighting research.The CIE, through
+    initiatives like the publication of CIE S 026/E:2018 “System for Metrology of
+    Optical Radiation for ipRGC-Influenced Responses to Light”, played a key role
+    in establishing standards for measuring how different aspects of light affect
+    our eyes. This includes defining specific functions, quantities and metrics to
+    describe how optical radiation stimulates various photoreceptor types, which can
+    influence non-visual effects of light on the human retina through melanopsin-expressing
+    intrinsically photosensitive retinal ganglion cells (ipRGCs). To date, however,
+    there is a lack of consensus within the large community studying the ipRGC-influenced
+    effects of light on humans (i.e. circadian entrainment, pupillary light reflex,
+    etc.) in laboratory-based studies about which characteristics of light to report.
+    As a result, the lack of suitable reporting practices hinders direct comparisons
+    between studies and makes it difficult to draw robust conclusions about the effects
+    of light exposure on human health and well-being.The ENLIGHT (Expert Network on
+    LIGHT interventions) checklist, described and discussed in this document, has
+    been designed to address this problem, and to assist reviewers, editors and readers
+    to appraise the completeness, applicability and potential for confounds of findings
+    in a study. This document, discussing the ENLIGHT checklist, will provide guidance
+    towards suitable reporting of experimental conditions and light metrics in studies
+    pertaining to ipRGC-influenced light responses in humans. This would directly
+    promote the utilization of the CIE S 026 alpha-opic toolbox whenever α-opic irradiance
+    and/or radiance and α-opic equivalent daylight illuminance (EDI) and equivalent
+    daylight luminance (EDL) are required. Overall this document will complement other
+    CIE documents.The harmonized reporting of light characteristics described in this
+    document discussing the ENLIGHT checklist will facilitate direct study comparisons
+    and allow for more effective meta-analyses. As neurobiological studies on the
+    ipRGC-influenced effects of light are often resource- and time-intensive, this
+    harmonization would be a crucial advancement for the field. In addition, the ENLIGHT
+    checklist would not only enhance the reliability and credibility of research outcomes
+    but also empower lighting professionals to make informed decisions and advancements
+    in the field. This document discusses the ENLIGHT checklist with the intention
+    to launch the discussion towards further consensus in the community.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

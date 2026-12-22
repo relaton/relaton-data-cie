@@ -1,0 +1,67 @@
+---
+id: CIETN0082017
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 008:2017
+  type: title-main
+- content: CIE TN 008:2017
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-008-2017?product_id=3163385
+docidentifier:
+- content: CIE TN 008:2017
+  type: CIE
+  primary: true
+docnumber: TN 008:2017
+date:
+- type: published
+  at: '2017'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.008.2017Contemporary lighting systems vary widely in
+    the degree to which their light output shows temporal variations (temporal light
+    modulation, TLM). TLM is known to affect human visual perception, neurobiology,
+    and performance, sometimes in adverse ways. Many standards development organizations,
+    regulators, and certification bodies have been active in seeking to address these
+    issues. Some researchers are actively studying the effects of TLM. However, current
+    activities are uncoordinated and risk being inefficient. The CIE, with the support
+    of Natural Resources Canada – Office of Energy Efficiency, the National Electrical
+    Manufacturers’ Association, Philips Lighting, BC Hydro, and the National Research
+    Council of Canada, convened a stakeholder workshop in Ottawa, Canada. February
+    8–9, 2017, to provide an impetus towards improved collaboration. The objective
+    of this meeting was to develop a roadmap of research, recommendations, and standards
+    activities related to temporal light modulation from lighting systems that are
+    needed in order to speed up the process of developing international standards
+    in an efficient way while preventing overlap and duplicate effort. The scope of
+    the meeting was limited to developing the roadmap, establishing collaborations,
+    and dividing the work amongst participants. The meeting was not intended to establish
+    the content details for future standards documents. This report summarizes the
+    current state of knowledge and standardisation concerning TLM, identifies gaps,
+    and sets out the roadmap developed by the workshop participants. The roadmap leads,
+    through collaborative effort, to evidence-based international standards intended
+    to limit undesirable TLM from lighting products and systems. Lighting systems
+    that meet these standards will thereby support the needs of lighting end-users,
+    which will facilitate the market acceptance of new technologies and the achievement
+    of energy-efficient targets.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

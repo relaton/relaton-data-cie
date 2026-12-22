@@ -1,0 +1,58 @@
+---
+id: CIETN0022014
+schema_version: v1.5.6
+type: standard
+title:
+- content: CIE TN 002:2014
+  type: title-main
+- content: CIE TN 002:2014
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-002-2014?product_id=3163379
+docidentifier:
+- content: CIE TN 002:2014
+  type: CIE
+  primary: true
+docnumber: TN 002:2014
+date:
+- type: published
+  at: '2014'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.002.2014Optical radiation has different effects on biological
+    systems. To quantify these effects usually the spectral distribution of a radiant
+    quantity is weighted with the action spectrum of that effect. By this a relation
+    between the photobiological and radiometric quantities is made.In very recent
+    publications, mainly in the field of photobiological safety, a link between an
+    actinic quantity and the corresponding photometric quantity is made mainly to
+    give a simplified risk assessment procedure by means of absolute photometric measurements
+    in combination with relative spectroradiometric measurements instead of absolute
+    spectroradiometric measurements. Unfortunately, different terms or even units
+    are used, e.g. “transformation factor” (Halbritter, 2011), „specific effective
+    radiant ultraviolet power” (EC, 2009; IEC, 2011a), “proportionality factor” (IEC,
+    2011b), “WB/lm factor” (IEC, 2011b), or new units are defined, e.g. “Blue Watt”,
+    “WB” (IEC, 2011b).This Technical Note proposes the definition of new terms relating
+    photobiological or photochemical quantities to photometric quantities. It adheres
+    to the correct use of units within the present International System of Units SI
+    (BIPM, 2006; ISO, 2009; ISO, 2008).'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie

@@ -1,0 +1,53 @@
+---
+id: CIETN0152023
+schema_version: v1.5.6
+type: standard
+title:
+- content: Second International Workshop on Circadian and Neurophysiological Photoreception
+  type: title-main
+- content: Second International Workshop on Circadian and Neurophysiological Photoreception
+  type: main
+source:
+- type: src
+  content: https://store.accuristech.com/standards/cie-tn-015-2023?product_id=3163392
+docidentifier:
+- content: CIE TN 015:2023
+  type: CIE
+  primary: true
+docnumber: TN 015:2023
+date:
+- type: published
+  at: '2023'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: cie.co.at
+    name:
+    - content: Commission Internationale de L'Eclairage
+    abbreviation:
+      content: CIE
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'DOI: 10.25039/TN.015.2023This Technical Note reports on the proceedings
+    and consensus of the invited experts of The Second International Workshop on Circadian
+    and Neurophysiological Photometry, 2019. This workshop acted on the basis of a
+    consensus of the participants, who are also the advisers to this report.The two
+    papers that followed from this workshop in 2020 and 2022 are cited in the report,
+    and these take precedence for the interpretation of its scientific consensus,
+    which is also set out here. Although Technical Notes can also include the personal
+    views of the reporter, the contents of this report have been agreed with all the
+    advisers, unless explicitly stated. The consensus and recommendations summarized
+    in this Technical Note do not necessarily represent the views of the CIE in relation
+    to circadian and neurophysiological photometry.'
+ext:
+  schema_version: v1.0.0
+  doctype:
+    content: document
+  flavor: cie
