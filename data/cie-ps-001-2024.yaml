@@ -3,9 +3,12 @@ id: CIEPS0012024
 schema_version: v1.5.6
 type: standard
 title:
-- content: CIE PS 001:2024
+- content: CIE Position Statement on Integrative Lighting
+  type: title-intro
+- content: Recommending Proper Light at the Proper Time, 3rd Edition
   type: title-main
-- content: CIE PS 001:2024
+- content: CIE Position Statement on Integrative Lighting - Recommending Proper Light
+    at the Proper Time, 3rd Edition
   type: main
 source:
 - type: src

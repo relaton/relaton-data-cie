@@ -3,9 +3,12 @@ id: CIE1101994
 schema_version: v1.5.6
 type: standard
 title:
-- content: CIE 110-1994
+- content: Spatial distribution of daylight
+  type: title-intro
+- content: Luminance distributions of various reference skies
   type: title-main
-- content: CIE 110-1994
+- content: Spatial distribution of daylight - Luminance distributions of various reference
+    skies
   type: main
 source:
 - type: src
