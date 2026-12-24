@@ -9,7 +9,7 @@ title:
   type: main
 source:
 - type: src
-  content: https://store.accuristech.com/standards/cie-x038-2013?product_id=1860287
+  content: https://store.accuristech.com/standards/cie-x038-2013?product_id=1857434
 docidentifier:
 - content: CIE x038:2013
   type: CIE
@@ -19,7 +19,7 @@ docidentifier:
 docnumber: x038:2013
 date:
 - type: published
-  at: '2013-06-01'
+  at: '2013-04-15'
 contributor:
 - role:
   - type: publisher
@@ -47,32 +47,32 @@ abstract:
     "Health and Wellbeing", "Workplace Lighting Concepts", "Hot Topics in Interior
     Lighting", "Advanced Correction Methods for Spectroradiometry", "Lighting the City "
     Applications and Economics", "Integrating Daylight and Electric Lighting", "LED
-    Photometry and Performance of Photometers", "Lighting the City - Luminaires and
+    Photometry and Performance of Photometers", "Lighting the City " Luminaires and
     Design", "Concepts in Lighting Quality", "Brightness and Colour, Individual or Shared
-    Percepts", "Lighting the City - Spaces", "Wellbeing, Glare and Comfort".
+    Percepts", "Lighting the City " Spaces", "Wellbeing, Glare and Comfort".
 
-    The Proceedings of this Conference consist of 1288 pages including 176 papers of
+    The Proceedings of this Conference consist of 1261 pages including 173 papers of
     oral and poster presentations with some 1200 figures and some 300 tables.
 relation:
 - type: updates
   bibitem:
     title:
     - content: Proceedings of CIE Centenary Conference "Towards a New Century of Light",
-        April 15/16, 2013, Paris, France
+        April 15/16, 2013, Paris, France (including Addendum 1)
       type: title-main
     - content: Proceedings of CIE Centenary Conference "Towards a New Century of Light",
-        April 15/16, 2013, Paris, France
+        April 15/16, 2013, Paris, France (including Addendum 1)
       type: main
     source:
     - type: src
-      content: https://www.techstreet.comhttps://store.accuristech.com/standards/cie-x038-2013?product_id=1857434
+      content: https://www.techstreet.comhttps://store.accuristech.com/standards/cie-x038-2013?product_id=1860287
     docidentifier:
     - content: CIE x038:2013
       type: CIE
       primary: true
     date:
     - type: published
-      at: '2013-04-15'
+      at: '2013-06-01'
 ext:
   schema_version: v1.0.0
   doctype:
