@@ -35,12 +35,6 @@
     year: '1992'
   :file: data/cie-x005-1992.yaml
 - :id:
-    _type: pubid:cie:conference
-    number: '006'
-    style: legacy
-    year: '1991'
-  :file: data/cie-x006-1991.yaml
-- :id:
     _type: pubid:cie:standard
     number: '006'
     style: slash
@@ -49,6 +43,12 @@
     s_prefix: true
   :file: data/cie-s-006-1-1998.yaml
 - :id:
+    _type: pubid:cie:conference
+    number: '006'
+    style: legacy
+    year: '1991'
+  :file: data/cie-x006-1991.yaml
+- :id:
     _type: pubid:cie:standard
     number: '007'
     style: legacy
@@ -56,18 +56,18 @@
     d_prefix: true
   :file: data/cie-d007-1994.yaml
 - :id:
-    _type: pubid:cie:conference
-    number: '007'
-    style: legacy
-    year: '1993'
-  :file: data/cie-x007-1993.yaml
-- :id:
     _type: pubid:cie:standard
     number: '007'
     style: slash
     year: '1998'
     s_prefix: true
   :file: data/cie-s-007-1998.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '007'
+    style: legacy
+    year: '1993'
+  :file: data/cie-x007-1993.yaml
 - :id:
     _type: pubid:cie:standard
     number: '008'
@@ -82,11 +82,11 @@
     year: '1994'
   :file: data/cie-x008-1994.yaml
 - :id:
-    _type: pubid:cie:conference
+    _type: pubid:cie:standard
     number: '009'
-    style: legacy
-    year: '1995'
-  :file: data/cie-x009-1995.yaml
+    year: '2002'
+    s_prefix: true
+  :file: data/cie-s-009-2002.yaml
 - :id:
     _type: pubid:cie:standard
     number: '009'
@@ -97,17 +97,11 @@
       format: slash_colon
   :file: data/cie-s-009-g-2002.yaml
 - :id:
-    _type: pubid:cie:standard
-    number: '009'
-    year: '2002'
-    s_prefix: true
-  :file: data/cie-s-009-2002.yaml
-- :id:
     _type: pubid:cie:conference
-    number: '010'
+    number: '009'
     style: legacy
-    year: '1996'
-  :file: data/cie-x010-1996.yaml
+    year: '1995'
+  :file: data/cie-x009-1995.yaml
 - :id:
     _type: pubid:cie:standard
     number: '010'
@@ -119,10 +113,10 @@
   :file: data/cie-s-010-e-2004.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '011'
+    number: '010'
     style: legacy
     year: '1996'
-  :file: data/cie-x011-1996.yaml
+  :file: data/cie-x010-1996.yaml
 - :id:
     _type: pubid:cie:standard
     number: '011'
@@ -134,10 +128,10 @@
   :file: data/cie-s-011-e-2003.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '012'
+    number: '011'
     style: legacy
-    year: '1997'
-  :file: data/cie-x012-1997.yaml
+    year: '1996'
+  :file: data/cie-x011-1996.yaml
 - :id:
     _type: pubid:cie:standard
     number: '012'
@@ -149,10 +143,10 @@
   :file: data/cie-s-012-e-2004.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '013'
+    number: '012'
     style: legacy
     year: '1997'
-  :file: data/cie-x013-1997.yaml
+  :file: data/cie-x012-1997.yaml
 - :id:
     _type: pubid:cie:standard
     number: '013'
@@ -164,32 +158,43 @@
   :file: data/cie-s-013-e-2003.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '014'
+    number: '013'
     style: legacy
-    year: '1998'
-  :file: data/cie-x014-1998.yaml
+    year: '1997'
+  :file: data/cie-x013-1997.yaml
 - :id:
     _type: pubid:cie:standard
     number: '014'
     part: '6'
-    year: '2013'
+    stage: DS
+    year: '2012'
     part_separator: dash
-    s_prefix: true
     language:
       code: E
       format: slash_colon
-  :file: data/cie-s-014-6-e-2013.yaml
+  :file: data/cie-ds-014-6-e-2012.yaml
 - :id:
     _type: pubid:cie:standard
     number: '014'
-    part: '5'
-    year: '2009'
+    part: '1'
+    year: '2006'
     part_separator: dash
     s_prefix: true
     language:
       code: E
       format: slash_colon
-  :file: data/cie-s-014-5-e-2009.yaml
+  :file: data/cie-s-014-1-e-2006.yaml
+- :id:
+    _type: pubid:cie:standard
+    number: '014'
+    part: '2'
+    year: '2006'
+    part_separator: dash
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  :file: data/cie-s-014-2-e-2006.yaml
 - :id:
     _type: pubid:cie:standard
     number: '014'
@@ -211,51 +216,40 @@
     language:
       code: E
       format: slash_colon
-  :file: data/cie-s-014-4-e-2007.yaml
+  :file: data/cie-s-014-4-e2007.yaml
 - :id:
     _type: pubid:cie:standard
     number: '014'
-    part: '2'
-    year: '2006'
+    part: '5'
+    year: '2009'
     part_separator: dash
     s_prefix: true
     language:
       code: E
       format: slash_colon
-  :file: data/cie-s-014-2-e-2006.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '014'
-    part: '1'
-    year: '2006'
-    part_separator: dash
-    s_prefix: true
-    language:
-      code: E
-      format: slash_colon
-  :file: data/cie-s-014-1-e-2006.yaml
+  :file: data/cie-s-014-5-e-2009.yaml
 - :id:
     _type: pubid:cie:standard
     number: '014'
     part: '6'
-    stage: DS
-    year: '2012'
+    year: '2013'
     part_separator: dash
+    s_prefix: true
     language:
       code: E
       format: slash_colon
-  :file: data/cie-ds-014-6-e-2012.yaml
+  :file: data/cie-s-014-6-e-2013.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '014'
+    style: legacy
+    year: '1998'
+  :file: data/cie-x014-1998.yaml
 - :id:
     _type: pubid:cie:standard
     number: '015'
     year: '2018'
   :file: data/cie-015-2018.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '015'
-    style: legacy
-    year: '1998'
-  :file: data/cie-x015-1998.yaml
 - :id:
     _type: pubid:cie:standard
     number: '015'
@@ -267,10 +261,10 @@
   :file: data/cie-s-015-e-2005.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '016'
+    number: '015'
     style: legacy
     year: '1998'
-  :file: data/cie-x016-1998.yaml
+  :file: data/cie-x015-1998.yaml
 - :id:
     _type: pubid:cie:standard
     number: '016'
@@ -281,6 +275,21 @@
       format: slash_colon
   :file: data/cie-s-016-e-2005.yaml
 - :id:
+    _type: pubid:cie:conference
+    number: '016'
+    style: legacy
+    year: '1998'
+  :file: data/cie-x016-1998.yaml
+- :id:
+    _type: pubid:cie:standard
+    number: '017'
+    stage: DIS
+    year: '2016'
+    language:
+      code: E
+      format: slash_colon
+  :file: data/cie-dis-017-e-2016.yaml
+- :id:
     _type: pubid:cie:joint-published
     number: '017'
     part: '4'
@@ -288,21 +297,6 @@
     year: '1987'
     copublisher: IEC
   :file: data/cie-iec-017-4-1987.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '017'
-    style: legacy
-    year: '2000'
-  :file: data/cie-x017-2000.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '017'
-    year: '2020'
-    s_prefix: true
-    language:
-      code: E
-      format: slash_colon
-  :file: data/cie-s-017-e-2020.yaml
 - :id:
     _type: pubid:cie:standard
     number: '017'
@@ -315,17 +309,18 @@
 - :id:
     _type: pubid:cie:standard
     number: '017'
-    stage: DIS
-    year: '2016'
+    year: '2020'
+    s_prefix: true
     language:
       code: E
       format: slash_colon
-  :file: data/cie-dis-017-e-2016.yaml
+  :file: data/cie-s-017-e-2020.yaml
 - :id:
-    _type: pubid:cie:standard
-    number: '018'
-    year: '2019'
-  :file: data/cie-018-2019.yaml
+    _type: pubid:cie:conference
+    number: '017'
+    style: legacy
+    year: '2000'
+  :file: data/cie-x017-2000.yaml
 - :id:
     _type: pubid:cie:standard
     number: '018'
@@ -334,16 +329,16 @@
     iteration: '2'
   :file: data/cie-018-2-1983.yaml
 - :id:
+    _type: pubid:cie:standard
+    number: '018'
+    year: '2019'
+  :file: data/cie-018-2019.yaml
+- :id:
     _type: pubid:cie:conference
     number: '018'
     style: legacy
     year: '1999'
   :file: data/cie-x018-1999.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '019'
-    year: '2001'
-  :file: data/cie-x019-2001.yaml
 - :id:
     _type: pubid:cie:standard
     number: '019'
@@ -355,10 +350,9 @@
   :file: data/cie-s-019-e-2006.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '020'
-    style: legacy
+    number: '019'
     year: '2001'
-  :file: data/cie-x020-2001.yaml
+  :file: data/cie-x019-2001.yaml
 - :id:
     _type: pubid:cie:standard
     number: '020'
@@ -370,9 +364,10 @@
   :file: data/cie-s-020-e-2007.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '021'
+    number: '020'
+    style: legacy
     year: '2001'
-  :file: data/cie-x021-2001.yaml
+  :file: data/cie-x020-2001.yaml
 - :id:
     _type: pubid:cie:standard
     number: '021'
@@ -384,23 +379,20 @@
   :file: data/cie-s-021-e-2011.yaml
 - :id:
     _type: pubid:cie:conference
+    number: '021'
+    year: '2001'
+  :file: data/cie-x021-2001.yaml
+- :id:
+    _type: pubid:cie:conference
     number: '022'
     year: '2001'
   :file: data/cie-x022-2001.yaml
 - :id:
-    _type: pubid:cie:conference
-    number: '023'
-    year: '2002'
-  :file: data/cie-x023-2002.yaml
-- :id:
     _type: pubid:cie:standard
     number: '023'
-    year: '2013'
-    s_prefix: true
-    language:
-      code: E
-      format: slash_colon
-  :file: data/cie-s-023-e-2013.yaml
+    style: legacy
+    year: '1973'
+  :file: data/cie-023-1973.yaml
 - :id:
     _type: pubid:cie:standard
     number: '023'
@@ -413,23 +405,17 @@
 - :id:
     _type: pubid:cie:standard
     number: '023'
-    style: legacy
-    year: '1973'
-  :file: data/cie-023-1973.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '024'
-    year: '2002'
-  :file: data/cie-x024-2002.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '024'
-    stage: DIS
-    year: '2015'
+    year: '2013'
+    s_prefix: true
     language:
       code: E
       format: slash_colon
-  :file: data/cie-dis-024-e-2015.yaml
+  :file: data/cie-s-023-e-2013.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '023'
+    year: '2002'
+  :file: data/cie-x023-2002.yaml
 - :id:
     _type: pubid:cie:standard
     number: '024'
@@ -441,6 +427,20 @@
   :file: data/cie-dis-024-e-2013.yaml
 - :id:
     _type: pubid:cie:standard
+    number: '024'
+    stage: DIS
+    year: '2015'
+    language:
+      code: E
+      format: slash_colon
+  :file: data/cie-dis-024-e-2015.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '024'
+    year: '2002'
+  :file: data/cie-x024-2002.yaml
+- :id:
+    _type: pubid:cie:standard
     number: '025'
     stage: DIS
     year: '2014'
@@ -448,20 +448,6 @@
       code: E
       format: slash_colon
   :file: data/cie-dis-025-e-2014.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '025'
-    year: '2003'
-  :file: data/cie-x025-2003.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '025'
-    year: '2015'
-    s_prefix: true
-    language:
-      code: E
-      format: slash_colon
-  :file: data/cie-s-025-e-2015.yaml
 - :id:
     _type: pubid:cie:supplement
     number: '1'
@@ -476,6 +462,20 @@
   :file: data/cie-dis-025-sp1-e-2019.yaml
 - :id:
     _type: pubid:cie:standard
+    number: '025'
+    year: '2015'
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  :file: data/cie-s-025-e-2015.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '025'
+    year: '2003'
+  :file: data/cie-x025-2003.yaml
+- :id:
+    _type: pubid:cie:standard
     number: '026'
     stage: DIS
     year: '2018'
@@ -484,11 +484,6 @@
       format: slash_colon
   :file: data/cie-dis-026-e-2018.yaml
 - :id:
-    _type: pubid:cie:conference
-    number: '026'
-    year: '2005'
-  :file: data/cie-x026-2005.yaml
-- :id:
     _type: pubid:cie:standard
     number: '026'
     year: '2018'
@@ -496,9 +491,9 @@
   :file: data/cie-s-026-2018.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '027'
-    year: '2004'
-  :file: data/cie-x027-2004.yaml
+    number: '026'
+    year: '2005'
+  :file: data/cie-x026-2005.yaml
 - :id:
     _type: pubid:cie:standard
     number: '027'
@@ -508,6 +503,11 @@
       code: E
       format: slash_colon
   :file: data/cie-s-027-e-2024.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '027'
+    year: '2004'
+  :file: data/cie-x027-2004.yaml
 - :id:
     _type: pubid:cie:conference
     number: '028'
@@ -641,11 +641,6 @@
     year: '1979'
   :file: data/cie-047-1979.yaml
 - :id:
-    _type: pubid:cie:conference
-    number: '048'
-    year: '2021'
-  :file: data/cie-x048-2021.yaml
-- :id:
     _type: pubid:cie:standard
     number: '048'
     style: legacy
@@ -653,15 +648,20 @@
   :file: data/cie-048-1980.yaml
 - :id:
     _type: pubid:cie:conference
-    number: '049'
-    year: '2022'
-  :file: data/cie-x049-2022.yaml
+    number: '048'
+    year: '2021'
+  :file: data/cie-x048-2021.yaml
 - :id:
     _type: pubid:cie:standard
     number: '049'
     style: legacy
     year: '1981'
   :file: data/cie-049-1981.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '049'
+    year: '2022'
+  :file: data/cie-x049-2022.yaml
 - :id:
     _type: pubid:cie:conference
     number: '050'
@@ -671,134 +671,404 @@
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: jurfkq
-  :file: data/cie-x051-2025-jurfkq.yaml
+    variant: 2aue4q
+  :file: data/cie-x051-2025-2aue4q.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: jvo6s2
-  :file: data/cie-x051-2025-jvo6s2.yaml
+    variant: 2gto2r
+  :file: data/cie-x051-2025-2gto2r.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: jwgn25
-  :file: data/cie-x051-2025-jwgn25.yaml
+    variant: 2qtxjh
+  :file: data/cie-x051-2025-2qtxjh.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: jg7zbb
-  :file: data/cie-x051-2025-jg7zbb.yaml
+    variant: 2un6vp
+  :file: data/cie-x051-2025-2un6vp.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: htajby
-  :file: data/cie-x051-2025-htajby.yaml
+    variant: 2xgrxf
+  :file: data/cie-x051-2025-2xgrxf.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: hw95kf
-  :file: data/cie-x051-2025-hw95kf.yaml
+    variant: 33bx34
+  :file: data/cie-x051-2025-33bx34.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: hutdy6
-  :file: data/cie-x051-2025-hutdy6.yaml
+    variant: 3cqtyb
+  :file: data/cie-x051-2025-3cqtyb.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: j8op8r
-  :file: data/cie-x051-2025-j8op8r.yaml
+    variant: 3wcf2g
+  :file: data/cie-x051-2025-3wcf2g.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: hh3bcu
-  :file: data/cie-x051-2025-hh3bcu.yaml
+    variant: 4b4wyh
+  :file: data/cie-x051-2025-4b4wyh.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: gj5nat
-  :file: data/cie-x051-2025-gj5nat.yaml
+    variant: 4co9x8
+  :file: data/cie-x051-2025-4co9x8.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: gvvpg6
-  :file: data/cie-x051-2025-gvvpg6.yaml
+    variant: 4hkuqe
+  :file: data/cie-x051-2025-4hkuqe.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: gas3kb
-  :file: data/cie-x051-2025-gas3kb.yaml
+    variant: 4nq5uj
+  :file: data/cie-x051-2025-4nq5uj.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: g3u6hj
-  :file: data/cie-x051-2025-g3u6hj.yaml
+    variant: 54p79z
+  :file: data/cie-x051-2025-54p79z.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: fzqpje
-  :file: data/cie-x051-2025-fzqpje.yaml
+    variant: 5auyzm
+  :file: data/cie-x051-2025-5auyzm.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: frmogw
-  :file: data/cie-x051-2025-frmogw.yaml
+    variant: 5bvj7b
+  :file: data/cie-x051-2025-5bvj7b.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: g3akta
-  :file: data/cie-x051-2025-g3akta.yaml
+    variant: 5gwtdr
+  :file: data/cie-x051-2025-5gwtdr.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: jecmou
-  :file: data/cie-x051-2025-jecmou.yaml
+    variant: 5nw454
+  :file: data/cie-x051-2025-5nw454.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: fghpkw
-  :file: data/cie-x051-2025-fghpkw.yaml
+    variant: 5q7vbn
+  :file: data/cie-x051-2025-5q7vbn.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: ffyskj
-  :file: data/cie-x051-2025-ffyskj.yaml
+    variant: 5xrjhv
+  :file: data/cie-x051-2025-5xrjhv.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: fmj9a9
-  :file: data/cie-x051-2025-fmj9a9.yaml
+    variant: 5ygcoe
+  :file: data/cie-x051-2025-5ygcoe.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: ezprdk
-  :file: data/cie-x051-2025-ezprdk.yaml
+    variant: 5yofj7
+  :file: data/cie-x051-2025-5yofj7.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: equfwz
-  :file: data/cie-x051-2025-equfwz.yaml
+    variant: 62xbgg
+  :file: data/cie-x051-2025-62xbgg.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 66v4jy
+  :file: data/cie-x051-2025-66v4jy.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 68gxvc
+  :file: data/cie-x051-2025-68gxvc.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 6q626j
+  :file: data/cie-x051-2025-6q626j.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 6rw4rv
+  :file: data/cie-x051-2025-6rw4rv.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 6zzq8k
+  :file: data/cie-x051-2025-6zzq8k.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 74duut
+  :file: data/cie-x051-2025-74duut.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 79pj4m
+  :file: data/cie-x051-2025-79pj4m.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7crdee
+  :file: data/cie-x051-2025-7crdee.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7dcr2b
+  :file: data/cie-x051-2025-7dcr2b.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7j9fzu
+  :file: data/cie-x051-2025-7j9fzu.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7qepyc
+  :file: data/cie-x051-2025-7qepyc.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7qg4y3
+  :file: data/cie-x051-2025-7qg4y3.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7rxkvs
+  :file: data/cie-x051-2025-7rxkvs.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 7vhr8f
+  :file: data/cie-x051-2025-7vhr8f.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 8b5p9t
+  :file: data/cie-x051-2025-8b5p9t.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 8f63da
+  :file: data/cie-x051-2025-8f63da.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 8jk73w
+  :file: data/cie-x051-2025-8jk73w.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 8n5496
+  :file: data/cie-x051-2025-8n5496.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 8offjr
+  :file: data/cie-x051-2025-8offjr.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 8zejj2
+  :file: data/cie-x051-2025-8zejj2.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 9be6ag
+  :file: data/cie-x051-2025-9be6ag.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: 9khqwg
+  :file: data/cie-x051-2025-9khqwg.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: a45ehp
+  :file: data/cie-x051-2025-a45ehp.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: ak4frj
+  :file: data/cie-x051-2025-ak4frj.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: b5xzq6
+  :file: data/cie-x051-2025-b5xzq6.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: b6sdbj
+  :file: data/cie-x051-2025-b6sdbj.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: bmq5kq
+  :file: data/cie-x051-2025-bmq5kq.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: bmvds7
+  :file: data/cie-x051-2025-bmvds7.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: bp38fd
+  :file: data/cie-x051-2025-bp38fd.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: btun5g
+  :file: data/cie-x051-2025-btun5g.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: c3z8qu
+  :file: data/cie-x051-2025-c3z8qu.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: c78p85
+  :file: data/cie-x051-2025-c78p85.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: cd5xq5
+  :file: data/cie-x051-2025-cd5xq5.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: cemvwf
+  :file: data/cie-x051-2025-cemvwf.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: ckaapq
+  :file: data/cie-x051-2025-ckaapq.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: ckce5k
+  :file: data/cie-x051-2025-ckce5k.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: cnzs3o
+  :file: data/cie-x051-2025-cnzs3o.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: cspnmp
+  :file: data/cie-x051-2025-cspnmp.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: d2twar
+  :file: data/cie-x051-2025-d2twar.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: d7qyoe
+  :file: data/cie-x051-2025-d7qyoe.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: dc9vks
+  :file: data/cie-x051-2025-dc9vks.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: ddrwb2
+  :file: data/cie-x051-2025-ddrwb2.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: dehqjf
+  :file: data/cie-x051-2025-dehqjf.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: do3g3x
+  :file: data/cie-x051-2025-do3g3x.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: dr6ucv
+  :file: data/cie-x051-2025-dr6ucv.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
@@ -821,50 +1091,8 @@
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: dr6ucv
-  :file: data/cie-x051-2025-dr6ucv.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: dehqjf
-  :file: data/cie-x051-2025-dehqjf.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: do3g3x
-  :file: data/cie-x051-2025-do3g3x.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: ddrwb2
-  :file: data/cie-x051-2025-ddrwb2.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: d7qyoe
-  :file: data/cie-x051-2025-d7qyoe.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: dc9vks
-  :file: data/cie-x051-2025-dc9vks.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: cspnmp
-  :file: data/cie-x051-2025-cspnmp.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: d2twar
-  :file: data/cie-x051-2025-d2twar.yaml
+    variant: equfwz
+  :file: data/cie-x051-2025-equfwz.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
@@ -875,391 +1103,440 @@
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: ckce5k
-  :file: data/cie-x051-2025-ckce5k.yaml
+    variant: ezprdk
+  :file: data/cie-x051-2025-ezprdk.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: cnzs3o
-  :file: data/cie-x051-2025-cnzs3o.yaml
+    variant: ffyskj
+  :file: data/cie-x051-2025-ffyskj.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: ckaapq
-  :file: data/cie-x051-2025-ckaapq.yaml
+    variant: fghpkw
+  :file: data/cie-x051-2025-fghpkw.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: cemvwf
-  :file: data/cie-x051-2025-cemvwf.yaml
+    variant: fmj9a9
+  :file: data/cie-x051-2025-fmj9a9.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: cd5xq5
-  :file: data/cie-x051-2025-cd5xq5.yaml
+    variant: frmogw
+  :file: data/cie-x051-2025-frmogw.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: c78p85
-  :file: data/cie-x051-2025-c78p85.yaml
+    variant: fzqpje
+  :file: data/cie-x051-2025-fzqpje.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: btun5g
-  :file: data/cie-x051-2025-btun5g.yaml
+    variant: g3akta
+  :file: data/cie-x051-2025-g3akta.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: c3z8qu
-  :file: data/cie-x051-2025-c3z8qu.yaml
+    variant: g3u6hj
+  :file: data/cie-x051-2025-g3u6hj.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: bp38fd
-  :file: data/cie-x051-2025-bp38fd.yaml
+    variant: gas3kb
+  :file: data/cie-x051-2025-gas3kb.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: bmvds7
-  :file: data/cie-x051-2025-bmvds7.yaml
+    variant: gj5nat
+  :file: data/cie-x051-2025-gj5nat.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: bmq5kq
-  :file: data/cie-x051-2025-bmq5kq.yaml
+    variant: gvvpg6
+  :file: data/cie-x051-2025-gvvpg6.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: b5xzq6
-  :file: data/cie-x051-2025-b5xzq6.yaml
+    variant: hh3bcu
+  :file: data/cie-x051-2025-hh3bcu.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: b6sdbj
-  :file: data/cie-x051-2025-b6sdbj.yaml
+    variant: htajby
+  :file: data/cie-x051-2025-htajby.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: ak4frj
-  :file: data/cie-x051-2025-ak4frj.yaml
+    variant: hutdy6
+  :file: data/cie-x051-2025-hutdy6.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: a45ehp
-  :file: data/cie-x051-2025-a45ehp.yaml
+    variant: hw95kf
+  :file: data/cie-x051-2025-hw95kf.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 9khqwg
-  :file: data/cie-x051-2025-9khqwg.yaml
+    variant: j8op8r
+  :file: data/cie-x051-2025-j8op8r.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 8n5496
-  :file: data/cie-x051-2025-8n5496.yaml
+    variant: jecmou
+  :file: data/cie-x051-2025-jecmou.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 9be6ag
-  :file: data/cie-x051-2025-9be6ag.yaml
+    variant: jg7zbb
+  :file: data/cie-x051-2025-jg7zbb.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 8zejj2
-  :file: data/cie-x051-2025-8zejj2.yaml
+    variant: jurfkq
+  :file: data/cie-x051-2025-jurfkq.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 8offjr
-  :file: data/cie-x051-2025-8offjr.yaml
+    variant: jvo6s2
+  :file: data/cie-x051-2025-jvo6s2.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7vhr8f
-  :file: data/cie-x051-2025-7vhr8f.yaml
+    variant: jwgn25
+  :file: data/cie-x051-2025-jwgn25.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 8jk73w
-  :file: data/cie-x051-2025-8jk73w.yaml
+    variant: kc5z2x
+  :file: data/cie-x051-2025-kc5z2x.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 8f63da
-  :file: data/cie-x051-2025-8f63da.yaml
+    variant: kc7797
+  :file: data/cie-x051-2025-kc7797.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 8b5p9t
-  :file: data/cie-x051-2025-8b5p9t.yaml
+    variant: kmdmn2
+  :file: data/cie-x051-2025-kmdmn2.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7rxkvs
-  :file: data/cie-x051-2025-7rxkvs.yaml
+    variant: kouub2
+  :file: data/cie-x051-2025-kouub2.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7qepyc
-  :file: data/cie-x051-2025-7qepyc.yaml
+    variant: kprwf9
+  :file: data/cie-x051-2025-kprwf9.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7qg4y3
-  :file: data/cie-x051-2025-7qg4y3.yaml
+    variant: kr3d33
+  :file: data/cie-x051-2025-kr3d33.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7dcr2b
-  :file: data/cie-x051-2025-7dcr2b.yaml
+    variant: kud68b
+  :file: data/cie-x051-2025-kud68b.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7crdee
-  :file: data/cie-x051-2025-7crdee.yaml
+    variant: mcw9tr
+  :file: data/cie-x051-2025-mcw9tr.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 7j9fzu
-  :file: data/cie-x051-2025-7j9fzu.yaml
+    variant: mrvwkq
+  :file: data/cie-x051-2025-mrvwkq.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 79pj4m
-  :file: data/cie-x051-2025-79pj4m.yaml
+    variant: n3cuc4
+  :file: data/cie-x051-2025-n3cuc4.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 6zzq8k
-  :file: data/cie-x051-2025-6zzq8k.yaml
+    variant: ne9arm
+  :file: data/cie-x051-2025-ne9arm.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 6rw4rv
-  :file: data/cie-x051-2025-6rw4rv.yaml
+    variant: nso6py
+  :file: data/cie-x051-2025-nso6py.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 74duut
-  :file: data/cie-x051-2025-74duut.yaml
+    variant: o47ms9
+  :file: data/cie-x051-2025-o47ms9.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 6q626j
-  :file: data/cie-x051-2025-6q626j.yaml
+    variant: o6w7y7
+  :file: data/cie-x051-2025-o6w7y7.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 68gxvc
-  :file: data/cie-x051-2025-68gxvc.yaml
+    variant: obru5d
+  :file: data/cie-x051-2025-obru5d.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5yofj7
-  :file: data/cie-x051-2025-5yofj7.yaml
+    variant: ocmn2d
+  :file: data/cie-x051-2025-ocmn2d.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 66v4jy
-  :file: data/cie-x051-2025-66v4jy.yaml
+    variant: ot5oru
+  :file: data/cie-x051-2025-ot5oru.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 62xbgg
-  :file: data/cie-x051-2025-62xbgg.yaml
+    variant: ov45ru
+  :file: data/cie-x051-2025-ov45ru.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5ygcoe
-  :file: data/cie-x051-2025-5ygcoe.yaml
+    variant: pbvfop
+  :file: data/cie-x051-2025-pbvfop.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5xrjhv
-  :file: data/cie-x051-2025-5xrjhv.yaml
+    variant: pjrt4t
+  :file: data/cie-x051-2025-pjrt4t.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5q7vbn
-  :file: data/cie-x051-2025-5q7vbn.yaml
+    variant: q8veby
+  :file: data/cie-x051-2025-q8veby.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5nw454
-  :file: data/cie-x051-2025-5nw454.yaml
+    variant: q9tjg8
+  :file: data/cie-x051-2025-q9tjg8.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5auyzm
-  :file: data/cie-x051-2025-5auyzm.yaml
+    variant: qftavk
+  :file: data/cie-x051-2025-qftavk.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5gwtdr
-  :file: data/cie-x051-2025-5gwtdr.yaml
+    variant: qj7c2s
+  :file: data/cie-x051-2025-qj7c2s.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 54p79z
-  :file: data/cie-x051-2025-54p79z.yaml
+    variant: qnzzyw
+  :file: data/cie-x051-2025-qnzzyw.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 5bvj7b
-  :file: data/cie-x051-2025-5bvj7b.yaml
+    variant: qpp8oa
+  :file: data/cie-x051-2025-qpp8oa.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 4nq5uj
-  :file: data/cie-x051-2025-4nq5uj.yaml
+    variant: qtpjd8
+  :file: data/cie-x051-2025-qtpjd8.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 4hkuqe
-  :file: data/cie-x051-2025-4hkuqe.yaml
+    variant: r2873e
+  :file: data/cie-x051-2025-r2873e.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 4co9x8
-  :file: data/cie-x051-2025-4co9x8.yaml
+    variant: rjdv5n
+  :file: data/cie-x051-2025-rjdv5n.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 4b4wyh
-  :file: data/cie-x051-2025-4b4wyh.yaml
+    variant: rjqs5f
+  :file: data/cie-x051-2025-rjqs5f.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 33bx34
-  :file: data/cie-x051-2025-33bx34.yaml
+    variant: rn46qr
+  :file: data/cie-x051-2025-rn46qr.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 3wcf2g
-  :file: data/cie-x051-2025-3wcf2g.yaml
+    variant: s367ku
+  :file: data/cie-x051-2025-s367ku.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 3cqtyb
-  :file: data/cie-x051-2025-3cqtyb.yaml
+    variant: sj3bgj
+  :file: data/cie-x051-2025-sj3bgj.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 2xgrxf
-  :file: data/cie-x051-2025-2xgrxf.yaml
+    variant: sm4ekb
+  :file: data/cie-x051-2025-sm4ekb.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 2un6vp
-  :file: data/cie-x051-2025-2un6vp.yaml
+    variant: smvhq5
+  :file: data/cie-x051-2025-smvhq5.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 2gto2r
-  :file: data/cie-x051-2025-2gto2r.yaml
+    variant: sz5u2w
+  :file: data/cie-x051-2025-sz5u2w.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 2qtxjh
-  :file: data/cie-x051-2025-2qtxjh.yaml
+    variant: t22ew7
+  :file: data/cie-x051-2025-t22ew7.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-  :file: data/cie-x051-2025.yaml
+    variant: t8dct5
+  :file: data/cie-x051-2025-t8dct5.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: 2aue4q
-  :file: data/cie-x051-2025-2aue4q.yaml
+    variant: tadrz2
+  :file: data/cie-x051-2025-tadrz2.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: zzzbeq
-  :file: data/cie-x051-2025-zzzbeq.yaml
+    variant: tfhwba
+  :file: data/cie-x051-2025-tfhwba.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: zcxwh4
-  :file: data/cie-x051-2025-zcxwh4.yaml
+    variant: tpghna
+  :file: data/cie-x051-2025-tpghna.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: zcunvy
-  :file: data/cie-x051-2025-zcunvy.yaml
+    variant: uu43xv
+  :file: data/cie-x051-2025-uu43xv.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: zgmhco
-  :file: data/cie-x051-2025-zgmhco.yaml
+    variant: v2xcgd
+  :file: data/cie-x051-2025-v2xcgd.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: ywvsfy
-  :file: data/cie-x051-2025-ywvsfy.yaml
+    variant: v57y54
+  :file: data/cie-x051-2025-v57y54.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: v64zfx
+  :file: data/cie-x051-2025-v64zfx.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: v6umqq
+  :file: data/cie-x051-2025-v6umqq.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: vwyd9b
+  :file: data/cie-x051-2025-vwyd9b.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: w53ran
+  :file: data/cie-x051-2025-w53ran.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: x2oy3r
+  :file: data/cie-x051-2025-x2oy3r.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: x3z2a4
+  :file: data/cie-x051-2025-x3z2a4.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: x5gzpg
+  :file: data/cie-x051-2025-x5gzpg.yaml
+- :id:
+    _type: pubid:cie:conference
+    number: '051'
+    year: '2025'
+    variant: xrp799
+  :file: data/cie-x051-2025-xrp799.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
@@ -1282,314 +1559,37 @@
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: x5gzpg
-  :file: data/cie-x051-2025-x5gzpg.yaml
+    variant: ywvsfy
+  :file: data/cie-x051-2025-ywvsfy.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: w53ran
-  :file: data/cie-x051-2025-w53ran.yaml
+    variant: zcunvy
+  :file: data/cie-x051-2025-zcunvy.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: x3z2a4
-  :file: data/cie-x051-2025-x3z2a4.yaml
+    variant: zcxwh4
+  :file: data/cie-x051-2025-zcxwh4.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: x2oy3r
-  :file: data/cie-x051-2025-x2oy3r.yaml
+    variant: zgmhco
+  :file: data/cie-x051-2025-zgmhco.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: v64zfx
-  :file: data/cie-x051-2025-v64zfx.yaml
+    variant: zzzbeq
+  :file: data/cie-x051-2025-zzzbeq.yaml
 - :id:
     _type: pubid:cie:conference
     number: '051'
     year: '2025'
-    variant: vwyd9b
-  :file: data/cie-x051-2025-vwyd9b.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: v6umqq
-  :file: data/cie-x051-2025-v6umqq.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: v57y54
-  :file: data/cie-x051-2025-v57y54.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: uu43xv
-  :file: data/cie-x051-2025-uu43xv.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: v2xcgd
-  :file: data/cie-x051-2025-v2xcgd.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: tpghna
-  :file: data/cie-x051-2025-tpghna.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: tfhwba
-  :file: data/cie-x051-2025-tfhwba.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: tadrz2
-  :file: data/cie-x051-2025-tadrz2.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: t8dct5
-  :file: data/cie-x051-2025-t8dct5.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: t22ew7
-  :file: data/cie-x051-2025-t22ew7.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: sz5u2w
-  :file: data/cie-x051-2025-sz5u2w.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: smvhq5
-  :file: data/cie-x051-2025-smvhq5.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: sj3bgj
-  :file: data/cie-x051-2025-sj3bgj.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: s367ku
-  :file: data/cie-x051-2025-s367ku.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: sm4ekb
-  :file: data/cie-x051-2025-sm4ekb.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: rn46qr
-  :file: data/cie-x051-2025-rn46qr.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: rjdv5n
-  :file: data/cie-x051-2025-rjdv5n.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: rjqs5f
-  :file: data/cie-x051-2025-rjqs5f.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: r2873e
-  :file: data/cie-x051-2025-r2873e.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: qtpjd8
-  :file: data/cie-x051-2025-qtpjd8.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: qpp8oa
-  :file: data/cie-x051-2025-qpp8oa.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kc5z2x
-  :file: data/cie-x051-2025-kc5z2x.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: qnzzyw
-  :file: data/cie-x051-2025-qnzzyw.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: qj7c2s
-  :file: data/cie-x051-2025-qj7c2s.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: q9tjg8
-  :file: data/cie-x051-2025-q9tjg8.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: qftavk
-  :file: data/cie-x051-2025-qftavk.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kc7797
-  :file: data/cie-x051-2025-kc7797.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: q8veby
-  :file: data/cie-x051-2025-q8veby.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: pjrt4t
-  :file: data/cie-x051-2025-pjrt4t.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kmdmn2
-  :file: data/cie-x051-2025-kmdmn2.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: pbvfop
-  :file: data/cie-x051-2025-pbvfop.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: ov45ru
-  :file: data/cie-x051-2025-ov45ru.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kprwf9
-  :file: data/cie-x051-2025-kprwf9.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: ot5oru
-  :file: data/cie-x051-2025-ot5oru.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kouub2
-  :file: data/cie-x051-2025-kouub2.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: ocmn2d
-  :file: data/cie-x051-2025-ocmn2d.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: obru5d
-  :file: data/cie-x051-2025-obru5d.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kr3d33
-  :file: data/cie-x051-2025-kr3d33.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: kud68b
-  :file: data/cie-x051-2025-kud68b.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: o6w7y7
-  :file: data/cie-x051-2025-o6w7y7.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: o47ms9
-  :file: data/cie-x051-2025-o47ms9.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: mcw9tr
-  :file: data/cie-x051-2025-mcw9tr.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: nso6py
-  :file: data/cie-x051-2025-nso6py.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: ne9arm
-  :file: data/cie-x051-2025-ne9arm.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: mrvwkq
-  :file: data/cie-x051-2025-mrvwkq.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: n3cuc4
-  :file: data/cie-x051-2025-n3cuc4.yaml
-- :id:
-    _type: pubid:cie:conference
-    number: '051'
-    year: '2025'
-    variant: xrp799
-  :file: data/cie-x051-2025-xrp799.yaml
+  :file: data/cie-x051-2025.yaml
 - :id:
     _type: pubid:cie:standard
     number: '053'
@@ -1816,13 +1816,6 @@
 - :id:
     _type: pubid:cie:joint-published
     number: '11664'
-    part: '6'
-    year: '2022'
-    copublisher: ISO
-  :file: data/cie-iso-11664-6-2022.yaml
-- :id:
-    _type: pubid:cie:joint-published
-    number: '11664'
     part: '5'
     year: '2016'
     copublisher: ISO
@@ -1837,18 +1830,25 @@
 - :id:
     _type: pubid:cie:joint-published
     number: '11664'
+    part: '6'
+    year: '2014'
+    copublisher: ISO
+  :file: data/cie-iso-11664-6-2014.yaml
+- :id:
+    _type: pubid:cie:joint-published
+    number: '11664'
+    part: '6'
+    year: '2022'
+    copublisher: ISO
+  :file: data/cie-iso-11664-6-2022.yaml
+- :id:
+    _type: pubid:cie:joint-published
+    number: '11664'
     part: '2'
     stage: DIS
     year: '2020'
     copublisher: ISO
   :file: data/cie-iso-dis-11664-2-2020.yaml
-- :id:
-    _type: pubid:cie:joint-published
-    number: '11664'
-    part: '6'
-    year: '2014'
-    copublisher: ISO
-  :file: data/cie-iso-11664-6-2014.yaml
 - :id:
     _type: pubid:cie:standard
     number: '117'
@@ -1984,14 +1984,14 @@
 - :id:
     _type: pubid:cie:standard
     number: '140'
-    year: '2019'
-  :file: data/cie-140-2019.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '140'
     style: legacy
     year: '2000'
   :file: data/cie-140-2000.yaml
+- :id:
+    _type: pubid:cie:standard
+    number: '140'
+    year: '2019'
+  :file: data/cie-140-2019.yaml
 - :id:
     _type: pubid:cie:standard
     number: '141'
@@ -2155,17 +2155,17 @@
 - :id:
     _type: pubid:cie:standard
     number: '170'
-    part: '2'
-    year: '2015'
-    part_separator: dash
-  :file: data/cie-170-2-2015.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '170'
     part: '1'
     year: '2006'
     part_separator: dash
   :file: data/cie-170-1-2006.yaml
+- :id:
+    _type: pubid:cie:standard
+    number: '170'
+    part: '2'
+    year: '2015'
+    part_separator: dash
+  :file: data/cie-170-2-2015.yaml
 - :id:
     _type: pubid:cie:standard
     number: '171'
@@ -2179,13 +2179,13 @@
 - :id:
     _type: pubid:cie:standard
     number: '173'
-    year: '2012'
-  :file: data/cie-173-2012.yaml
+    year: '2006'
+  :file: data/cie-173-2006.yaml
 - :id:
     _type: pubid:cie:standard
     number: '173'
-    year: '2006'
-  :file: data/cie-173-2006.yaml
+    year: '2012'
+  :file: data/cie-173-2012.yaml
 - :id:
     _type: pubid:cie:standard
     number: '174'
@@ -2623,11 +2623,6 @@
     year: '2022'
   :file: data/cie-248-2022.yaml
 - :id:
-    _type: pubid:cie:standard
-    number: '249'
-    year: '2022'
-  :file: data/cie-249-2022.yaml
-- :id:
     _type: pubid:cie:corrigendum
     number: '1'
     base:
@@ -2635,6 +2630,11 @@
       number: '249'
       year: '2022'
   :file: data/cie-249-2022-cor1.yaml
+- :id:
+    _type: pubid:cie:standard
+    number: '249'
+    year: '2022'
+  :file: data/cie-249-2022.yaml
 - :id:
     _type: pubid:cie:standard
     number: '250'
@@ -2982,8 +2982,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP01
-    conference: '048'
-  :file: data/cie-x048-op01.yaml
+    conference: '043'
+  :file: data/cie-x043-op01.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP01
@@ -2992,8 +2992,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP01
-    conference: '043'
-  :file: data/cie-x043-op01.yaml
+    conference: '048'
+  :file: data/cie-x048-op01.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP012
@@ -3037,13 +3037,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP02
-    conference: '048'
-  :file: data/cie-x048-op02.yaml
+    conference: '044'
+  :file: data/cie-x044-op02.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP02
-    conference: '044'
-  :file: data/cie-x044-op02.yaml
+    conference: '048'
+  :file: data/cie-x048-op02.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP022
@@ -3077,8 +3077,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP03
-    conference: '048'
-  :file: data/cie-x048-op03.yaml
+    page: 6-10
+  :file: data/cie-op03-6-10.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP03
@@ -3087,13 +3087,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP03
-    page: 6-10
-  :file: data/cie-op03-6-10.yaml
+    conference: '044'
+  :file: data/cie-x044-op03.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP03
-    conference: '044'
-  :file: data/cie-x044-op03.yaml
+    conference: '048'
+  :file: data/cie-x048-op03.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP030
@@ -3137,13 +3137,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP04
-    conference: '044'
-  :file: data/cie-x044-op04.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP04
-    conference: '048'
-  :file: data/cie-x048-op04.yaml
+    page: 11-18
+  :file: data/cie-op04-11-18.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP04
@@ -3152,8 +3147,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP04
-    page: 11-18
-  :file: data/cie-op04-11-18.yaml
+    conference: '044'
+  :file: data/cie-x044-op04.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP04
+    conference: '048'
+  :file: data/cie-x048-op04.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP040
@@ -3197,8 +3197,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP05
-    conference: '048'
-  :file: data/cie-x048-op05.yaml
+    page: 19-28
+  :file: data/cie-op05-19-28.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP05
@@ -3207,8 +3207,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP05
-    page: 19-28
-  :file: data/cie-op05-19-28.yaml
+    conference: '048'
+  :file: data/cie-x048-op05.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP050
@@ -3252,8 +3252,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP06
-    conference: '048'
-  :file: data/cie-x048-op06.yaml
+    page: 29-33
+  :file: data/cie-op06-29-33.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP06
+    conference: '043'
+  :file: data/cie-x043-op06.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP06
@@ -3262,13 +3267,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP06
-    page: 29-33
-  :file: data/cie-op06-29-33.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP06
-    conference: '043'
-  :file: data/cie-x043-op06.yaml
+    conference: '048'
+  :file: data/cie-x048-op06.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP060
@@ -3317,11 +3317,6 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP07
-    conference: '048'
-  :file: data/cie-x048-op07.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP07
     page: 34-42
   :file: data/cie-op07-34-42.yaml
 - :id:
@@ -3329,6 +3324,11 @@
     number: OP07
     conference: '044'
   :file: data/cie-x044-op07.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP07
+    conference: '048'
+  :file: data/cie-x048-op07.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP070
@@ -3377,11 +3377,6 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP08
-    conference: '048'
-  :file: data/cie-x048-op08.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP08
     page: 43-49
   :file: data/cie-op08-43-49.yaml
 - :id:
@@ -3389,6 +3384,11 @@
     number: OP08
     conference: '043'
   :file: data/cie-x043-op08.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP08
+    conference: '048'
+  :file: data/cie-x048-op08.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP080
@@ -3437,11 +3437,6 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP10
-    conference: '048'
-  :file: data/cie-x048-op10.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP10
     conference: '043'
   :file: data/cie-x043-op10.yaml
 - :id:
@@ -3451,9 +3446,9 @@
   :file: data/cie-x044-op10.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP11
+    number: OP10
     conference: '048'
-  :file: data/cie-x048-op11.yaml
+  :file: data/cie-x048-op10.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP11
@@ -3471,9 +3466,9 @@
   :file: data/cie-x044-op11.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP12
+    number: OP11
     conference: '048'
-  :file: data/cie-x048-op12.yaml
+  :file: data/cie-x048-op11.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP12
@@ -3481,14 +3476,9 @@
   :file: data/cie-x044-op12.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP13
-    conference: '044'
-  :file: data/cie-x044-op13.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP13
+    number: OP12
     conference: '048'
-  :file: data/cie-x048-op13.yaml
+  :file: data/cie-x048-op12.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP13
@@ -3501,9 +3491,14 @@
   :file: data/cie-x043-op13.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP14
+    number: OP13
+    conference: '044'
+  :file: data/cie-x044-op13.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP13
     conference: '048'
-  :file: data/cie-x048-op14.yaml
+  :file: data/cie-x048-op13.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP14
@@ -3521,14 +3516,14 @@
   :file: data/cie-x044-op14.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP15
+    number: OP14
     conference: '048'
-  :file: data/cie-x048-op15.yaml
+  :file: data/cie-x048-op14.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP15
-    conference: '043'
-  :file: data/cie-x043-op15.yaml
+    page: 105-112
+  :file: data/cie-op15-105-112.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP15
@@ -3537,18 +3532,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP15
-    page: 105-112
-  :file: data/cie-op15-105-112.yaml
+    conference: '043'
+  :file: data/cie-x043-op15.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP16
+    number: OP15
     conference: '048'
-  :file: data/cie-x048-op16.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP16
-    page: 93-99
-  :file: data/cie-op16-93-99.yaml
+  :file: data/cie-x048-op15.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP16
@@ -3557,13 +3547,23 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP16
+    page: 93-99
+  :file: data/cie-op16-93-99.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP16
     conference: '043'
   :file: data/cie-x043-op16.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP17
+    number: OP16
     conference: '048'
-  :file: data/cie-x048-op17.yaml
+  :file: data/cie-x048-op16.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP17
+    page: 100-105
+  :file: data/cie-op17-100-105.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP17
@@ -3577,18 +3577,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP17
-    page: 100-105
-  :file: data/cie-op17-100-105.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP18
-    conference: '043'
-  :file: data/cie-x043-op18.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP18
     conference: '048'
-  :file: data/cie-x048-op18.yaml
+  :file: data/cie-x048-op17.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP18
@@ -3601,9 +3591,14 @@
   :file: data/cie-op18-122-126.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP19
+    number: OP18
     conference: '043'
-  :file: data/cie-x043-op19.yaml
+  :file: data/cie-x043-op18.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP18
+    conference: '048'
+  :file: data/cie-x048-op18.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP19
@@ -3616,6 +3611,16 @@
   :file: data/cie-op19-127-136.yaml
 - :id:
     _type: pubid:cie:proceedings
+    number: OP19
+    conference: '043'
+  :file: data/cie-x043-op19.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP20
+    page: 137-142
+  :file: data/cie-op20-137-142.yaml
+- :id:
+    _type: pubid:cie:proceedings
     number: OP20
     conference: '043'
   :file: data/cie-x043-op20.yaml
@@ -3626,9 +3631,14 @@
   :file: data/cie-x048-op20.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP20
-    page: 137-142
-  :file: data/cie-op20-137-142.yaml
+    number: OP21
+    page: 123-132
+  :file: data/cie-op21-123-132.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP21
+    page: 143-149
+  :file: data/cie-op21-143-149.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP21
@@ -3641,24 +3651,14 @@
   :file: data/cie-x048-op21.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP21
-    page: 143-149
-  :file: data/cie-op21-143-149.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP21
-    page: 123-132
-  :file: data/cie-op21-123-132.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP22
-    conference: '048'
-  :file: data/cie-x048-op22.yaml
-- :id:
-    _type: pubid:cie:proceedings
     number: OP22
     page: 133-137
   :file: data/cie-op22-133-137.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP22
+    page: 150-157
+  :file: data/cie-op22-150-157.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP22
@@ -3667,13 +3667,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP22
-    page: 150-157
-  :file: data/cie-op22-150-157.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP23
     conference: '048'
-  :file: data/cie-x048-op23.yaml
+  :file: data/cie-x048-op22.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP23
@@ -3691,14 +3686,19 @@
   :file: data/cie-x043-op23.yaml
 - :id:
     _type: pubid:cie:proceedings
+    number: OP23
+    conference: '048'
+  :file: data/cie-x048-op23.yaml
+- :id:
+    _type: pubid:cie:proceedings
     number: OP24
     page: 147-154
   :file: data/cie-op24-147-154.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP24
-    conference: '048'
-  :file: data/cie-x048-op24.yaml
+    page: 168-172
+  :file: data/cie-op24-168-172.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP24
@@ -3707,13 +3707,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP24
-    page: 168-172
-  :file: data/cie-op24-168-172.yaml
+    conference: '048'
+  :file: data/cie-x048-op24.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP25
-    conference: '048'
-  :file: data/cie-x048-op25.yaml
+    page: 155-160
+  :file: data/cie-op25-155-160.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP25
@@ -3722,13 +3722,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP25
-    page: 155-160
-  :file: data/cie-op25-155-160.yaml
+    conference: '048'
+  :file: data/cie-x048-op25.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP26
-    conference: '048'
-  :file: data/cie-x048-op26.yaml
+    page: 161-168
+  :file: data/cie-op26-161-168.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP26
@@ -3737,8 +3737,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP26
-    page: 161-168
-  :file: data/cie-op26-161-168.yaml
+    conference: '048'
+  :file: data/cie-x048-op26.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP27
@@ -3747,18 +3747,18 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP27
-    conference: '048'
-  :file: data/cie-x048-op27.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP27
     page: 185-192
   :file: data/cie-op27-185-192.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP28
+    number: OP27
     conference: '048'
-  :file: data/cie-x048-op28.yaml
+  :file: data/cie-x048-op27.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP28
+    page: 174-180
+  :file: data/cie-op28-174-180.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP28
@@ -3767,13 +3767,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP28
-    page: 174-180
-  :file: data/cie-op28-174-180.yaml
+    conference: '048'
+  :file: data/cie-x048-op28.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP29
-    conference: '048'
-  :file: data/cie-x048-op29.yaml
+    page: 181-190
+  :file: data/cie-op29-181-190.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP29
@@ -3782,13 +3782,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP29
-    page: 181-190
-  :file: data/cie-op29-181-190.yaml
+    conference: '048'
+  :file: data/cie-x048-op29.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP30
-    conference: '048'
-  :file: data/cie-x048-op30.yaml
+    page: 191-200
+  :file: data/cie-op30-191-200.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP30
@@ -3797,18 +3797,18 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP30
-    page: 191-200
-  :file: data/cie-op30-191-200.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP31
     conference: '048'
-  :file: data/cie-x048-op31.yaml
+  :file: data/cie-x048-op30.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP31
     page: 218-227
   :file: data/cie-op31-218-227.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP31
+    conference: '048'
+  :file: data/cie-x048-op31.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP32
@@ -3817,13 +3817,18 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP33
+    page: 228-237
+  :file: data/cie-op33-228-237.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP33
     conference: '048'
   :file: data/cie-x048-op33.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP33
-    page: 228-237
-  :file: data/cie-op33-228-237.yaml
+    number: OP34
+    page: 201-208
+  :file: data/cie-op34-201-208.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP34
@@ -3836,14 +3841,9 @@
   :file: data/cie-x048-op34.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP34
-    page: 201-208
-  :file: data/cie-op34-201-208.yaml
-- :id:
-    _type: pubid:cie:proceedings
     number: OP35
-    conference: '048'
-  :file: data/cie-x048-op35.yaml
+    page: 209-214
+  :file: data/cie-op35-209-214.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP35
@@ -3852,8 +3852,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP35
-    page: 209-214
-  :file: data/cie-op35-209-214.yaml
+    conference: '048'
+  :file: data/cie-x048-op35.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP36
+    page: 215-221
+  :file: data/cie-op36-215-221.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP36
@@ -3861,9 +3866,9 @@
   :file: data/cie-op36-258-266.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP36
-    page: 215-221
-  :file: data/cie-op36-215-221.yaml
+    number: OP37
+    page: 222-227
+  :file: data/cie-op37-222-227.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP37
@@ -3874,11 +3879,6 @@
     number: OP37
     conference: '048'
   :file: data/cie-x048-op37.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP37
-    page: 222-227
-  :file: data/cie-op37-222-227.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP38
@@ -3892,13 +3892,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP40
-    conference: '048'
-  :file: data/cie-x048-op40.yaml
+    page: 294-302
+  :file: data/cie-op40-294-302.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP40
-    page: 294-302
-  :file: data/cie-op40-294-302.yaml
+    conference: '048'
+  :file: data/cie-x048-op40.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP42
@@ -3907,23 +3907,23 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP43
-    conference: '048'
-  :file: data/cie-x048-op43.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP43
     page: 303-313
   :file: data/cie-op43-303-313.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP44
+    number: OP43
     conference: '048'
-  :file: data/cie-x048-op44.yaml
+  :file: data/cie-x048-op43.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP44
     page: 314-317
   :file: data/cie-op44-314-317.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP44
+    conference: '048'
+  :file: data/cie-x048-op44.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP45
@@ -3937,18 +3937,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP46
-    conference: '048'
-  :file: data/cie-x048-op46.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP46
     page: 329-339
   :file: data/cie-op46-329-339.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP47
+    number: OP46
     conference: '048'
-  :file: data/cie-x048-op47.yaml
+  :file: data/cie-x048-op46.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP47
@@ -3956,9 +3951,9 @@
   :file: data/cie-op47-340-347.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP48
+    number: OP47
     conference: '048'
-  :file: data/cie-x048-op48.yaml
+  :file: data/cie-x048-op47.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP48
@@ -3966,9 +3961,9 @@
   :file: data/cie-op48-348-355.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP49
+    number: OP48
     conference: '048'
-  :file: data/cie-x048-op49.yaml
+  :file: data/cie-x048-op48.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP49
@@ -3976,9 +3971,9 @@
   :file: data/cie-op49-356-366.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP50
+    number: OP49
     conference: '048'
-  :file: data/cie-x048-op50.yaml
+  :file: data/cie-x048-op49.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP50
@@ -3986,9 +3981,9 @@
   :file: data/cie-op50-367-376.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP51
+    number: OP50
     conference: '048'
-  :file: data/cie-x048-op51.yaml
+  :file: data/cie-x048-op50.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP51
@@ -3996,9 +3991,9 @@
   :file: data/cie-op51-377-384.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP52
+    number: OP51
     conference: '048'
-  :file: data/cie-x048-op52.yaml
+  :file: data/cie-x048-op51.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP52
@@ -4006,14 +4001,19 @@
   :file: data/cie-op52-385-395.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP53
+    number: OP52
     conference: '048'
-  :file: data/cie-x048-op53.yaml
+  :file: data/cie-x048-op52.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP53
     page: 396-403
   :file: data/cie-op53-396-403.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP53
+    conference: '048'
+  :file: data/cie-x048-op53.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP54
@@ -4022,18 +4022,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: OP55
-    conference: '048'
-  :file: data/cie-x048-op55.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: OP55
     page: 404-411
   :file: data/cie-op55-404-411.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP56
+    number: OP55
     conference: '048'
-  :file: data/cie-x048-op56.yaml
+  :file: data/cie-x048-op55.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP56
@@ -4041,14 +4036,19 @@
   :file: data/cie-op56-412-421.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: OP57
+    number: OP56
     conference: '048'
-  :file: data/cie-x048-op57.yaml
+  :file: data/cie-x048-op56.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP57
     page: 422-426
   :file: data/cie-op57-422-426.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: OP57
+    conference: '048'
+  :file: data/cie-x048-op57.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: OP58
@@ -4182,13 +4182,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO01
-    page: 806-814
-  :file: data/cie-po01-806-814.yaml
+    page: 404-407
+  :file: data/cie-po01-404-407.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO01
-    page: 404-407
-  :file: data/cie-po01-404-407.yaml
+    page: 806-814
+  :file: data/cie-po01-806-814.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO010
@@ -4272,11 +4272,6 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO03
-    conference: '048'
-  :file: data/cie-x048-po03.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO03
     page: 412-415
   :file: data/cie-po03-412-415.yaml
 - :id:
@@ -4284,6 +4279,11 @@
     number: PO03
     page: 823-826
   :file: data/cie-po03-823-826.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO03
+    conference: '048'
+  :file: data/cie-x048-po03.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO030
@@ -4322,6 +4322,11 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO04
+    page: 416-422
+  :file: data/cie-po04-416-422.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO04
     page: 827-832
   :file: data/cie-po04-827-832.yaml
 - :id:
@@ -4329,11 +4334,6 @@
     number: PO04
     conference: '048'
   :file: data/cie-x048-po04.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO04
-    page: 416-422
-  :file: data/cie-po04-416-422.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO040
@@ -4382,8 +4382,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO05
-    conference: '048'
-  :file: data/cie-x048-po05.yaml
+    page: 423-430
+  :file: data/cie-po05-423-430.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO05
@@ -4392,13 +4392,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO05
-    page: 423-430
-  :file: data/cie-po05-423-430.yaml
+    conference: '043'
+  :file: data/cie-x043-po05.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO05
-    conference: '043'
-  :file: data/cie-x043-po05.yaml
+    conference: '048'
+  :file: data/cie-x048-po05.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO050
@@ -4482,13 +4482,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO07
-    conference: '043'
-  :file: data/cie-x043-po07.yaml
+    page: 839-846
+  :file: data/cie-po07-839-846.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO07
-    page: 839-846
-  :file: data/cie-po07-839-846.yaml
+    conference: '043'
+  :file: data/cie-x043-po07.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO070
@@ -4527,16 +4527,6 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO08
-    conference: '043'
-  :file: data/cie-x043-po08.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO08
-    conference: '048'
-  :file: data/cie-x048-po08.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO08
     page: 441-449
   :file: data/cie-po08-441-449.yaml
 - :id:
@@ -4544,6 +4534,16 @@
     number: PO08
     page: 847-855
   :file: data/cie-po08-847-855.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO08
+    conference: '043'
+  :file: data/cie-x043-po08.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO08
+    conference: '048'
+  :file: data/cie-x048-po08.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO080
@@ -4582,8 +4582,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO09
-    conference: '048'
-  :file: data/cie-x048-po09.yaml
+    page: 450-456
+  :file: data/cie-po09-450-456.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO09
+    page: 856-861
+  :file: data/cie-po09-856-861.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO09
@@ -4592,13 +4597,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO09
-    page: 450-456
-  :file: data/cie-po09-450-456.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO09
-    page: 856-861
-  :file: data/cie-po09-856-861.yaml
+    conference: '048'
+  :file: data/cie-x048-po09.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO090
@@ -4647,18 +4647,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO10
-    conference: '043'
-  :file: data/cie-x043-po10.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO10
     page: 457-460
   :file: data/cie-po10-457-460.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO103
-    conference: '050'
-  :file: data/cie-x050-po103.yaml
+    number: PO10
+    conference: '043'
+  :file: data/cie-x043-po10.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO103
@@ -4666,9 +4661,9 @@
   :file: data/cie-po103-1163-1167.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO104
+    number: PO103
     conference: '050'
-  :file: data/cie-x050-po104.yaml
+  :file: data/cie-x050-po103.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO104
@@ -4676,14 +4671,19 @@
   :file: data/cie-po104-1168-1172.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO105
+    number: PO104
     conference: '050'
-  :file: data/cie-x050-po105.yaml
+  :file: data/cie-x050-po104.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO105
     page: 1173-1180
   :file: data/cie-po105-1173-1180.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO105
+    conference: '050'
+  :file: data/cie-x050-po105.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO106
@@ -4707,13 +4707,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO108
-    conference: '050'
-  :file: data/cie-x050-po108.yaml
+    page: 1193-1199
+  :file: data/cie-po108-1193-1199.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO108
-    page: 1193-1199
-  :file: data/cie-po108-1193-1199.yaml
+    conference: '050'
+  :file: data/cie-x050-po108.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO109
@@ -4722,13 +4722,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO11
-    page: 862-865
-  :file: data/cie-po11-862-865.yaml
+    page: 461-465
+  :file: data/cie-po11-461-465.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO11
-    conference: '048'
-  :file: data/cie-x048-po11.yaml
+    page: 862-865
+  :file: data/cie-po11-862-865.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO11
@@ -4737,8 +4737,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO11
-    page: 461-465
-  :file: data/cie-po11-461-465.yaml
+    conference: '048'
+  :file: data/cie-x048-po11.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO111
@@ -4832,8 +4832,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO13
-    conference: '048'
-  :file: data/cie-x048-po13.yaml
+    page: 472-476
+  :file: data/cie-po13-472-476.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO13
@@ -4842,8 +4842,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO13
-    page: 472-476
-  :file: data/cie-po13-472-476.yaml
+    conference: '048'
+  :file: data/cie-x048-po13.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO130
@@ -4892,11 +4892,6 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO14
-    conference: '048'
-  :file: data/cie-x048-po14.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO14
     page: 477-482
   :file: data/cie-po14-477-482.yaml
 - :id:
@@ -4904,6 +4899,11 @@
     number: PO14
     conference: '043'
   :file: data/cie-x043-po14.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO14
+    conference: '048'
+  :file: data/cie-x048-po14.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO140
@@ -4952,8 +4952,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO15
-    conference: '048'
-  :file: data/cie-x048-po15.yaml
+    page: 483-484
+  :file: data/cie-po15-483-484.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO15
@@ -4962,8 +4962,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO15
-    page: 483-484
-  :file: data/cie-po15-483-484.yaml
+    conference: '048'
+  :file: data/cie-x048-po15.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO152
@@ -5002,13 +5002,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO16
-    conference: '043'
-  :file: data/cie-x043-po16.yaml
+    page: 485-487
+  :file: data/cie-po16-485-487.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO16
-    page: 485-487
-  :file: data/cie-po16-485-487.yaml
+    conference: '043'
+  :file: data/cie-x043-po16.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO161
@@ -5037,6 +5037,11 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO17
+    page: 488-491
+  :file: data/cie-po17-488-491.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO17
     conference: '043'
   :file: data/cie-x043-po17.yaml
 - :id:
@@ -5044,11 +5049,6 @@
     number: PO17
     conference: '048'
   :file: data/cie-x048-po17.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO17
-    page: 488-491
-  :file: data/cie-po17-488-491.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO170
@@ -5087,8 +5087,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO19
-    conference: '048'
-  :file: data/cie-x048-po19.yaml
+    page: 499-504
+  :file: data/cie-po19-499-504.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO19
@@ -5097,18 +5097,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO19
-    page: 499-504
-  :file: data/cie-po19-499-504.yaml
+    conference: '048'
+  :file: data/cie-x048-po19.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO20
     conference: '048'
   :file: data/cie-x048-po20.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO21
-    conference: '048'
-  :file: data/cie-x048-po21.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO21
@@ -5124,6 +5119,11 @@
     number: PO21
     conference: '043'
   :file: data/cie-x043-po21.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO21
+    conference: '048'
+  :file: data/cie-x048-po21.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO22
@@ -5147,18 +5147,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO24
-    page: 881-891
-  :file: data/cie-po24-881-891.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO24
     page: 526-533
   :file: data/cie-po24-526-533.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO25
-    page: 892-901
-  :file: data/cie-po25-892-901.yaml
+    number: PO24
+    page: 881-891
+  :file: data/cie-po24-881-891.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO25
@@ -5166,14 +5161,19 @@
   :file: data/cie-po25-534-543.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO26
-    page: 902-912
-  :file: data/cie-po26-902-912.yaml
+    number: PO25
+    page: 892-901
+  :file: data/cie-po25-892-901.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO26
     page: 544-551
   :file: data/cie-po26-544-551.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO26
+    page: 902-912
+  :file: data/cie-po26-902-912.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO26
@@ -5187,18 +5187,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO28
-    conference: '048'
-  :file: data/cie-x048-po28.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO28
     page: 552-555
   :file: data/cie-po28-552-555.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO29
+    number: PO28
     conference: '048'
-  :file: data/cie-x048-po29.yaml
+  :file: data/cie-x048-po28.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO29
@@ -5206,14 +5201,19 @@
   :file: data/cie-po29-556-563.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO30
+    number: PO29
     conference: '048'
-  :file: data/cie-x048-po30.yaml
+  :file: data/cie-x048-po29.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO30
     page: 564-569
   :file: data/cie-po30-564-569.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO30
+    conference: '048'
+  :file: data/cie-x048-po30.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO31
@@ -5222,13 +5222,18 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO32
+    page: 579-583
+  :file: data/cie-po32-579-583.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO32
     conference: '048'
   :file: data/cie-x048-po32.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO32
-    page: 579-583
-  :file: data/cie-po32-579-583.yaml
+    number: PO33
+    page: 584-590
+  :file: data/cie-po33-584-590.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO33
@@ -5236,9 +5241,9 @@
   :file: data/cie-x043-po33.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO33
-    page: 584-590
-  :file: data/cie-po33-584-590.yaml
+    number: PO34
+    page: 591-597
+  :file: data/cie-po34-591-597.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO34
@@ -5247,18 +5252,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO34
-    conference: '048'
-  :file: data/cie-x048-po34.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO34
     conference: '043'
   :file: data/cie-x043-po34.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO34
-    page: 591-597
-  :file: data/cie-po34-591-597.yaml
+    conference: '048'
+  :file: data/cie-x048-po34.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO35
@@ -5277,13 +5277,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO36
-    conference: '048'
-  :file: data/cie-x048-po36.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO36
-    conference: '043'
-  :file: data/cie-x043-po36.yaml
+    page: 604-611
+  :file: data/cie-po36-604-611.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO36
@@ -5292,18 +5287,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO36
-    page: 604-611
-  :file: data/cie-po36-604-611.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO37
     conference: '043'
-  :file: data/cie-x043-po37.yaml
+  :file: data/cie-x043-po36.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO37
+    number: PO36
     conference: '048'
-  :file: data/cie-x048-po37.yaml
+  :file: data/cie-x048-po36.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO37
@@ -5316,14 +5306,24 @@
   :file: data/cie-po37-942-949.yaml
 - :id:
     _type: pubid:cie:proceedings
+    number: PO37
+    conference: '043'
+  :file: data/cie-x043-po37.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO37
+    conference: '048'
+  :file: data/cie-x048-po37.yaml
+- :id:
+    _type: pubid:cie:proceedings
     number: PO38
     page: 616-625
   :file: data/cie-po38-616-625.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO38
-    conference: '048'
-  :file: data/cie-x048-po38.yaml
+    page: 950-958
+  :file: data/cie-po38-950-958.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO38
@@ -5332,8 +5332,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO38
-    page: 950-958
-  :file: data/cie-po38-950-958.yaml
+    conference: '048'
+  :file: data/cie-x048-po38.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO39
@@ -5342,13 +5342,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO39
-    conference: '048'
-  :file: data/cie-x048-po39.yaml
+    conference: '043'
+  :file: data/cie-x043-po39.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO39
-    conference: '043'
-  :file: data/cie-x043-po39.yaml
+    conference: '048'
+  :file: data/cie-x048-po39.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO40
@@ -5357,18 +5357,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO40
-    conference: '048'
-  :file: data/cie-x048-po40.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO40
     conference: '043'
   :file: data/cie-x043-po40.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO41
+    number: PO40
     conference: '048'
-  :file: data/cie-x048-po41.yaml
+  :file: data/cie-x048-po40.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO41
@@ -5381,9 +5376,9 @@
   :file: data/cie-x043-po41.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO42
+    number: PO41
     conference: '048'
-  :file: data/cie-x048-po42.yaml
+  :file: data/cie-x048-po41.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO42
@@ -5396,9 +5391,14 @@
   :file: data/cie-x043-po42.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO43
+    number: PO42
     conference: '048'
-  :file: data/cie-x048-po43.yaml
+  :file: data/cie-x048-po42.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO43
+    page: 984-989
+  :file: data/cie-po43-984-989.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO43
@@ -5407,13 +5407,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO43
-    page: 984-989
-  :file: data/cie-po43-984-989.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO44
     conference: '048'
-  :file: data/cie-x048-po44.yaml
+  :file: data/cie-x048-po43.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO44
@@ -5421,9 +5416,14 @@
   :file: data/cie-x043-po44.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO45
+    number: PO44
     conference: '048'
-  :file: data/cie-x048-po45.yaml
+  :file: data/cie-x048-po44.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO45
+    page: 990-996
+  :file: data/cie-po45-990-996.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO45
@@ -5432,13 +5432,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO45
-    page: 990-996
-  :file: data/cie-po45-990-996.yaml
+    conference: '048'
+  :file: data/cie-x048-po45.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO46
-    conference: '048'
-  :file: data/cie-x048-po46.yaml
+    page: 997-1006
+  :file: data/cie-po46-997-1006.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO46
@@ -5447,13 +5447,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO46
-    page: 997-1006
-  :file: data/cie-po46-997-1006.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO47
     conference: '048'
-  :file: data/cie-x048-po47.yaml
+  :file: data/cie-x048-po46.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO47
@@ -5461,9 +5456,9 @@
   :file: data/cie-x043-po47.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO48
+    number: PO47
     conference: '048'
-  :file: data/cie-x048-po48.yaml
+  :file: data/cie-x048-po47.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO48
@@ -5471,9 +5466,9 @@
   :file: data/cie-x043-po48.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO49
+    number: PO48
     conference: '048'
-  :file: data/cie-x048-po49.yaml
+  :file: data/cie-x048-po48.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO49
@@ -5481,14 +5476,19 @@
   :file: data/cie-x043-po49.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO50
+    number: PO49
     conference: '048'
-  :file: data/cie-x048-po50.yaml
+  :file: data/cie-x048-po49.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO50
     conference: '043'
   :file: data/cie-x043-po50.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO50
+    conference: '048'
+  :file: data/cie-x048-po50.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO51
@@ -5497,13 +5497,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO53
-    conference: '048'
-  :file: data/cie-x048-po53.yaml
+    conference: '043'
+  :file: data/cie-x043-po53.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO53
-    conference: '043'
-  :file: data/cie-x043-po53.yaml
+    conference: '048'
+  :file: data/cie-x048-po53.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO54
@@ -5532,13 +5532,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO60
-    conference: '048'
-  :file: data/cie-x048-po60.yaml
+    page: 1007-1011
+  :file: data/cie-po60-1007-1011.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO60
-    page: 1007-1011
-  :file: data/cie-po60-1007-1011.yaml
+    conference: '048'
+  :file: data/cie-x048-po60.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO63
@@ -5547,23 +5547,23 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PO64
-    conference: '048'
-  :file: data/cie-x048-po64.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PO64
     page: 1012-1017
   :file: data/cie-po64-1012-1017.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PO65
+    number: PO64
     conference: '048'
-  :file: data/cie-x048-po65.yaml
+  :file: data/cie-x048-po64.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO65
     page: 1018-1026
   :file: data/cie-po65-1018-1026.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PO65
+    conference: '048'
+  :file: data/cie-x048-po65.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PO66
@@ -5732,13 +5732,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP02
-    page: 483-489
-  :file: data/cie-pp02-483-489.yaml
+    page: 238-246
+  :file: data/cie-pp02-238-246.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP02
-    page: 238-246
-  :file: data/cie-pp02-238-246.yaml
+    page: 483-489
+  :file: data/cie-pp02-483-489.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP020
@@ -5772,8 +5772,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP03
-    conference: '043'
-  :file: data/cie-x043-pp03.yaml
+    page: 247-251
+  :file: data/cie-pp03-247-251.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP03
@@ -5782,13 +5782,8 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP03
-    page: 247-251
-  :file: data/cie-pp03-247-251.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PP04
-    page: 498-502
-  :file: data/cie-pp04-498-502.yaml
+    conference: '043'
+  :file: data/cie-x043-pp03.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP04
@@ -5797,8 +5792,18 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP04
+    page: 498-502
+  :file: data/cie-pp04-498-502.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PP04
     conference: '043'
   :file: data/cie-x043-pp04.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PP05
+    page: 256-264
+  :file: data/cie-pp05-256-264.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP05
@@ -5811,19 +5816,9 @@
   :file: data/cie-x043-pp05.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PP05
-    page: 256-264
-  :file: data/cie-pp05-256-264.yaml
-- :id:
-    _type: pubid:cie:proceedings
     number: PP06
     page: 265-270
   :file: data/cie-pp06-265-270.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PP06
-    conference: '043'
-  :file: data/cie-x043-pp06.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP06
@@ -5831,9 +5826,9 @@
   :file: data/cie-pp06-512-521.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PP07
+    number: PP06
     conference: '043'
-  :file: data/cie-x043-pp07.yaml
+  :file: data/cie-x043-pp06.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP07
@@ -5841,14 +5836,19 @@
   :file: data/cie-pp07-522-529.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PP08
+    number: PP07
     conference: '043'
-  :file: data/cie-x043-pp08.yaml
+  :file: data/cie-x043-pp07.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP08
     page: 271-275
   :file: data/cie-pp08-271-275.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PP08
+    conference: '043'
+  :file: data/cie-x043-pp08.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP09
@@ -5867,13 +5867,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP10
-    page: 538-543
-  :file: data/cie-pp10-538-543.yaml
+    page: 295-300
+  :file: data/cie-pp10-295-300.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP10
-    page: 295-300
-  :file: data/cie-pp10-295-300.yaml
+    page: 538-543
+  :file: data/cie-pp10-538-543.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP11
@@ -5897,13 +5897,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP14
-    page: 564-568
-  :file: data/cie-pp14-564-568.yaml
+    page: 319-329
+  :file: data/cie-pp14-319-329.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP14
-    page: 319-329
-  :file: data/cie-pp14-319-329.yaml
+    page: 564-568
+  :file: data/cie-pp14-564-568.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP15
@@ -5952,23 +5952,23 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP20
-    page: 604-610
-  :file: data/cie-pp20-604-610.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PP20
     page: 374-377
   :file: data/cie-pp20-374-377.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PP21
-    page: 611-621
-  :file: data/cie-pp21-611-621.yaml
+    number: PP20
+    page: 604-610
+  :file: data/cie-pp20-604-610.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP21
     page: 378-383
   :file: data/cie-pp21-378-383.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PP21
+    page: 611-621
+  :file: data/cie-pp21-611-621.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP22
@@ -5987,23 +5987,23 @@
 - :id:
     _type: pubid:cie:proceedings
     number: PP24
-    page: 634-640
-  :file: data/cie-pp24-634-640.yaml
-- :id:
-    _type: pubid:cie:proceedings
-    number: PP24
     page: 394-403
   :file: data/cie-pp24-394-403.yaml
 - :id:
     _type: pubid:cie:proceedings
-    number: PP25
-    page: 641-648
-  :file: data/cie-pp25-641-648.yaml
+    number: PP24
+    page: 634-640
+  :file: data/cie-pp24-634-640.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP25
     page: 276-283
   :file: data/cie-pp25-276-283.yaml
+- :id:
+    _type: pubid:cie:proceedings
+    number: PP25
+    page: 641-648
+  :file: data/cie-pp25-641-648.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: PP26
@@ -6122,13 +6122,13 @@
 - :id:
     _type: pubid:cie:proceedings
     number: WP01
-    conference: '048'
-  :file: data/cie-x048-wp01.yaml
+    page: 427-432
+  :file: data/cie-wp01-427-432.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: WP01
-    page: 427-432
-  :file: data/cie-wp01-427-432.yaml
+    conference: '048'
+  :file: data/cie-x048-wp01.yaml
 - :id:
     _type: pubid:cie:proceedings
     number: WP02
