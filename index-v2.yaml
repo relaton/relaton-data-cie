@@ -209,17 +209,6 @@
 - :id:
     _type: pubid:cie:standard
     number: '014'
-    part: '4'
-    year: '2007'
-    part_separator: dash
-    s_prefix: true
-    language:
-      code: E
-      format: slash_colon
-  :file: data/cie-s-014-4-e2007.yaml
-- :id:
-    _type: pubid:cie:standard
-    number: '014'
     part: '5'
     year: '2009'
     part_separator: dash
@@ -245,6 +234,17 @@
     style: legacy
     year: '1998'
   :file: data/cie-x014-1998.yaml
+- :id:
+    _type: pubid:cie:standard
+    number: '014'
+    part: '4'
+    year: '2007'
+    part_separator: dash
+    s_prefix: true
+    language:
+      code: E
+      format: slash_colon
+  :file: data/cie-s-014-4-e2007.yaml
 - :id:
     _type: pubid:cie:standard
     number: '015'

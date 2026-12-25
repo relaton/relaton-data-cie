@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-cie",
   "workflow": "Crawler",
-  "run_id": "51713569418",
+  "run_id": "51840600686",
   "run_attempt": "1",
-  "source_revision": "afedf0ebbb68b690b7a57abdbb72cf38b27536f1",
+  "source_revision": "2809ac3485da2170518f3deae392dc167c8a4875",
   "crawler": "bundle exec relaton-fetch cie",
-  "crawled_at": "2026-12-25T03:48:07Z"
+  "crawled_at": "2026-12-25T21:07:46Z"
 }

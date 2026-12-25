@@ -1,0 +1,170 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 21,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 1158
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/cie-op17-pages-103-110.yaml",
+        "id": "CIE OP17 Pages 103-110",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/cie-po05-pages-224-229.yaml",
+        "id": "CIE PO05 Pages 224-229",
+        "error": "Failed to match: expected one of [[\\x30-\\x39]] at line 1 char 10."
+      },
+      {
+        "file": "data/cie-ps-001-2024.yaml",
+        "id": "CIE PS 001:2024",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-ps-002-2025.yaml",
+        "id": "CIE PS 002:2025",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-ps-003-2025.yaml",
+        "id": "CIE PS 003:2025",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-001-2014.yaml",
+        "id": "CIE TN 001:2014",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-002-2014.yaml",
+        "id": "CIE TN 002:2014",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-003-2015.yaml",
+        "id": "CIE TN 003:2015",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-004-2016.yaml",
+        "id": "CIE TN 004:2016",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-005-2016.yaml",
+        "id": "CIE TN 005:2016",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-006-2016.yaml",
+        "id": "CIE TN 006:2016",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-007-2017.yaml",
+        "id": "CIE TN 007:2017",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-008-2017.yaml",
+        "id": "CIE TN 008:2017",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-009-2019.yaml",
+        "id": "CIE TN 009:2019",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-010-2019.yaml",
+        "id": "CIE TN 010:2019",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-011-2020.yaml",
+        "id": "CIE TN 011:2020",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-012-2021.yaml",
+        "id": "CIE TN 012:2021",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-013-2022.yaml",
+        "id": "CIE TN 013:2022",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-014-2023.yaml",
+        "id": "CIE TN 014:2023",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-015-2023.yaml",
+        "id": "CIE TN 015:2023",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      },
+      {
+        "file": "data/cie-tn-016-2026.yaml",
+        "id": "CIE TN 016:2026",
+        "error": "Failed to match: expected one of [[\\x41-\\x5a], [\\x30-\\x39]] at line 1 char 7."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T20:04:23+00:00",
+  "finished_at": "2026-12-25T21:07:45+00:00",
+  "duration_seconds": 3801.902,
+  "version": 1,
+  "dataset": "cie",
+  "repository": "relaton/relaton-data-cie",
+  "run_id": "51840600686",
+  "source_revision": "2809ac3485da2170518f3deae392dc167c8a4875",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}
