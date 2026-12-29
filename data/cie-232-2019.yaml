@@ -7,14 +7,6 @@ title:
   type: title-main
 - content: CIE 232:2019
   type: main
-- language: de
-  script: Latn
-  content: CIE 232:2019(DE)
-  type: title-main
-- language: de
-  script: Latn
-  content: CIE 232:2019(DE)
-  type: main
 source:
 - type: src
   content: https://store.accuristech.com/standards/cie-232-2019?product_id=2074145
@@ -52,15 +44,6 @@ relation:
 - type: hasTranslation
   bibitem:
     type: standard
-    title:
-    - language: de
-      script: Latn
-      content: CIE 232:2019(DE)
-      type: title-main
-    - language: de
-      script: Latn
-      content: CIE 232:2019(DE)
-      type: main
     source:
     - type: src
       content: https://store.accuristech.com/standards/cie-232-2019-de?product_id=2247892
