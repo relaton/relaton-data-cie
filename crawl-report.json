@@ -6,28 +6,18 @@
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
-    "records_failed": 1,
+    "records_failed": 0,
     "records_unindexed": 21,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
-    "sources_fetched": 0,
-    "files_written": 0
+    "sources_fetched": 1,
+    "files_written": 1158
   },
   "timings": {},
-  "upstream_errors": {
-    "ChallengeError": 1
-  },
+  "upstream_errors": {},
   "lists": {
-    "failed": [
-      {
-        "id": "cie",
-        "url": "https://www.techstreet.com/cie/searches/31156444",
-        "phase": "fetch",
-        "error": "ChallengeError",
-        "message": "Cloudflare challenge did not clear after 30s"
-      }
-    ],
+    "failed": [],
     "unindexed": [
       {
         "file": "data/cie-op17-pages-103-110.yaml",
@@ -139,14 +129,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-30T20:52:49+00:00",
-  "finished_at": "2026-12-30T20:55:01+00:00",
-  "duration_seconds": 131.604,
+  "started_at": "2026-12-31T21:01:45+00:00",
+  "finished_at": "2026-12-31T22:05:27+00:00",
+  "duration_seconds": 3822.337,
   "version": 1,
   "dataset": "cie",
   "repository": "relaton/relaton-data-cie",
-  "run_id": "52837585748",
-  "source_revision": "170e8e20bdcb9caabab8b667d3f23cfa7d541f17",
+  "run_id": "53037543997",
+  "source_revision": "42e193c28872d04aff0728d8bfb86887a7391176",
   "options": {
     "output": ".",
     "limit": null,
